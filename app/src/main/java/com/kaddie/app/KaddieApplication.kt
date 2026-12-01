@@ -11,6 +11,13 @@ import okhttp3.OkHttpClient
 import java.util.concurrent.TimeUnit
 import com.kaddie.app.data.dictionary.DictionaryInitializer
 import com.kaddie.app.data.local.KaddieDatabase
+import com.kaddie.app.data.location.AndroidLocationProvider
+import com.kaddie.app.data.location.AndroidPlaceGeocoder
+import com.kaddie.app.data.location.DeviceLocationProvider
+import com.kaddie.app.data.price.KomparoApiFactory
+import com.kaddie.app.data.price.SelectedStoresRepository
+import com.kaddie.app.data.price.SharedPrefsStringPreference
+import com.kaddie.app.data.receipt.AndroidReceiptDocumentSource
 import com.kaddie.app.data.remote.KaddieApiFactory
 import com.kaddie.app.data.remote.ShoppingRemoteDataSource
 import com.kaddie.app.data.repository.RoomProductDictionaryRepository
@@ -24,6 +31,11 @@ import com.kaddie.app.data.sync.RoomSyncStore
 import com.kaddie.app.data.sync.SharedPrefsSyncPreferences
 import com.kaddie.app.data.sync.WorkManagerSyncScheduler
 import com.kaddie.app.domain.matching.ProductMatchingService
+import com.kaddie.app.domain.price.CompareListUseCase
+import com.kaddie.app.domain.price.PlaceGeocoder
+import com.kaddie.app.domain.price.PriceRemoteDataSource
+import com.kaddie.app.domain.receipt.ReceiptDocumentSource
+import com.kaddie.app.domain.receipt.ReceiptRemoteDataSource
 import com.kaddie.app.domain.repository.ShoppingListRepository
 import com.kaddie.app.domain.sync.SyncEngine
 import com.kaddie.app.domain.sync.SyncManager
@@ -62,6 +74,22 @@ class AppContainer(context: Context) {
         baseUrl = BuildConfig.API_BASE_URL,
         auth = authRepository,
     )
+    /** Comparateur de prix Komparo : même session Cognito, API distincte. Les listes n'en dépendent jamais. */
+    val priceRemote: PriceRemoteDataSource = KomparoApiFactory.create(
+        baseUrl = BuildConfig.KOMPARO_API_BASE_URL,
+        auth = authRepository,
+    )
+    /** Tickets de caisse : lecture par l'API Komparo (modèle de vision), prix privés de l'utilisateur. */
+    val receiptRemote: ReceiptRemoteDataSource = KomparoApiFactory.createReceipts(
+        baseUrl = BuildConfig.KOMPARO_API_BASE_URL,
+        auth = authRepository,
+    )
+    val receiptDocuments: ReceiptDocumentSource = AndroidReceiptDocumentSource(context)
+    val selectedStores = SelectedStoresRepository(SharedPrefsStringPreference(context, "selected_stores"))
+    val locationProvider: DeviceLocationProvider = AndroidLocationProvider(context)
+    val placeGeocoder: PlaceGeocoder = AndroidPlaceGeocoder(context)
+    val compareList = CompareListUseCase(priceRemote)
+
     val shoppingLists: ShoppingListRepository = RoomShoppingListRepository(database, outbox)
     val matching = ProductMatchingService(
         dictionary = RoomProductDictionaryRepository(database, outbox),

@@ -1,0 +1,69 @@
+{
+  "query": {
+    "latitude": 44.906,
+    "longitude": -0.49,
+    "radiusKm": 2,
+    "chains": [
+      "leclerc"
+    ]
+  },
+  "count": 1,
+  "fromCache": false,
+  "truncated": false,
+  "warnings": [],
+  "stores": [
+    {
+      "storeId": "leclerc-n13637594948",
+      "chain": "leclerc",
+      "chainLabel": "E.Leclerc",
+      "name": "E.Leclerc",
+      "format": "HYPER",
+      "address": {
+        "street": "Route d'Accès Leclerc Drive",
+        "postcode": "33560",
+        "city": "Sainte-Eulalie",
+        "display": "E.Leclerc, Route d'Accès Leclerc Drive, Sainte-Eulalie, Bordeaux, Gironde, Nouvelle-Aquitaine, France métropolitaine, 33560, France"
+      },
+      "latitude": 44.9054699,
+      "longitude": -0.4904872,
+      "distanceKm": 0.07,
+      "website": "https://www.e.leclerc/mag/e-leclerc-sainte-eulalie",
+      "openingHours": "Mo-Fr 08:30-21:00; Sa 08:30-20:30; Su 09:00-12:30",
+      "osm": {
+        "type": "node",
+        "id": 13637594948,
+        "url": "https://www.openstreetmap.org/node/13637594948"
+      },
+      "catalogs": [
+        {
+          "collector": "open-prices",
+          "status": "AVAILABLE",
+          "mapping": "EXACT",
+          "merchantId": "NODE/13637594948",
+          "url": null,
+          "reason": null
+        },
+        {
+          "collector": "leclerc-prospectus",
+          "status": "AVAILABLE",
+          "mapping": "INFERRED",
+          "merchantId": "e-leclerc-sainte-eulalie",
+          "url": "https://www.e.leclerc/mag/e-leclerc-sainte-eulalie",
+          "reason": "Catalogue déduit de la page magasin e.leclerc (tag OSM website) ; promotions et mises en avant uniquement"
+        },
+        {
+          "collector": "leclerc-drive",
+          "status": "UNAVAILABLE",
+          "mapping": "UNRESOLVED",
+          "merchantId": null,
+          "url": "https://www.e.leclerc/mag/e-leclerc-sainte-eulalie",
+          "reason": "Catalogue non identifié : leclercdrive.fr répond 403 (protection DataDome) aux requêtes HTTP et à un navigateur headless standard ; e.leclerc n'expose que le catalogue national non alimentaire"
+        }
+      ],
+      "priceLookupAvailable": true,
+      "source": "OpenStreetMap (Nominatim)",
+      "updatedAt": "2026-12-01T14:35:28.783Z"
+    }
+  ],
+  "attribution": "© les contributeurs d'OpenStreetMap (ODbL)"
+}

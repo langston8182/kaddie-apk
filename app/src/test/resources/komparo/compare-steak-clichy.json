@@ -1,0 +1,4228 @@
+{
+  "searchId": "fab06f9d-b726-44c8-9c97-23bf8db9c254",
+  "generatedAt": "2026-12-01T14:35:35.252Z",
+  "query": {
+    "raw": "steak haché 5%",
+    "normalized": "steak hache 5%",
+    "ean": null,
+    "tokens": [
+      "steak",
+      "hache"
+    ],
+    "category": {
+      "id": "boeuf-hache",
+      "label": "Bœuf haché / steak haché"
+    },
+    "attributes": {
+      "fatPercentage": 5
+    },
+    "interpretedBy": "RULES"
+  },
+  "sortBy": "NORMALIZED_PRICE",
+  "stores": [
+    {
+      "storeId": "leclerc-w74471994",
+      "chain": "leclerc",
+      "chainLabel": "E.Leclerc",
+      "name": "Centre Commercial E.Leclerc",
+      "format": "HYPER",
+      "address": {
+        "street": "Rue Pierre Dreyfus",
+        "postcode": "92110",
+        "city": "Clichy",
+        "display": "Centre Commercial E.Leclerc, Rue Pierre Dreyfus, Clichy, Nanterre, Hauts-de-Seine, Île-de-France, France métropolitaine, 92110, France"
+      },
+      "latitude": 48.904484,
+      "longitude": 2.3199813,
+      "website": "https://www.e.leclerc/mag/e-leclerc-clichy",
+      "openingHours": "Mo-Sa 09:00-21:00",
+      "osm": {
+        "type": "way",
+        "id": 74471994,
+        "url": "https://www.openstreetmap.org/way/74471994"
+      },
+      "catalogs": [
+        {
+          "collector": "open-prices",
+          "status": "AVAILABLE",
+          "mapping": "EXACT",
+          "merchantId": "WAY/74471994",
+          "url": null,
+          "reason": null
+        },
+        {
+          "collector": "leclerc-prospectus",
+          "status": "AVAILABLE",
+          "mapping": "INFERRED",
+          "merchantId": "e-leclerc-clichy",
+          "url": "https://www.e.leclerc/mag/e-leclerc-clichy",
+          "reason": "Catalogue déduit de la page magasin e.leclerc (tag OSM website) ; promotions et mises en avant uniquement"
+        },
+        {
+          "collector": "leclerc-drive",
+          "status": "UNAVAILABLE",
+          "mapping": "UNRESOLVED",
+          "merchantId": null,
+          "url": "https://www.e.leclerc/mag/e-leclerc-clichy",
+          "reason": "Catalogue non identifié : leclercdrive.fr répond 403 (protection DataDome) aux requêtes HTTP et à un navigateur headless standard ; e.leclerc n'expose que le catalogue national non alimentaire"
+        }
+      ],
+      "priceLookupAvailable": true,
+      "source": "OpenStreetMap (Nominatim)",
+      "updatedAt": "2026-12-01T14:35:35.233Z"
+    },
+    {
+      "storeId": "carrefour-n6738523599",
+      "chain": "carrefour",
+      "chainLabel": "Carrefour",
+      "name": "Carrefour Market",
+      "format": "MARKET",
+      "address": {
+        "street": "7 Place Françoise Dorin",
+        "postcode": "75017",
+        "city": "Paris",
+        "display": "Carrefour Market, 7, Place Françoise Dorin, Quartier des Batignolles, Paris 17e Arrondissement, Paris, Île-de-France, France métropolitaine, 75017, France"
+      },
+      "latitude": 48.8890169,
+      "longitude": 2.3141289,
+      "website": "https://www.carrefour.fr/magasin/market-paris-batignolles",
+      "openingHours": "Mo-Sa 08:30-21:00; Su 09:00-12:30",
+      "osm": {
+        "type": "node",
+        "id": 6738523599,
+        "url": "https://www.openstreetmap.org/node/6738523599"
+      },
+      "catalogs": [
+        {
+          "collector": "open-prices",
+          "status": "AVAILABLE",
+          "mapping": "EXACT",
+          "merchantId": "NODE/6738523599",
+          "url": null,
+          "reason": null
+        },
+        {
+          "collector": "carrefour-drive",
+          "status": "UNAVAILABLE",
+          "mapping": "INFERRED",
+          "merchantId": "market-paris-batignolles",
+          "url": "https://www.carrefour.fr/magasin/market-paris-batignolles",
+          "reason": "Identifiant déduit du site du magasin (tag OSM), non vérifié : carrefour.fr répond 403 (challenge Cloudflare « Vérifions que vous n'êtes pas un robot ») aux requêtes HTTP et à un navigateur headless standard"
+        }
+      ],
+      "priceLookupAvailable": true,
+      "source": "OpenStreetMap (Nominatim)",
+      "updatedAt": "2026-12-01T14:35:35.233Z"
+    },
+    {
+      "storeId": "leclerc-w977490397",
+      "chain": "leclerc",
+      "chainLabel": "E.Leclerc",
+      "name": "E.Leclerc",
+      "format": "HYPER",
+      "address": {
+        "street": "38 Rue d'Alsace",
+        "postcode": "92300",
+        "city": "Levallois-Perret",
+        "display": "E.Leclerc, 38, Rue d'Alsace, Levallois-Perret, Nanterre, Hauts-de-Seine, Île-de-France, France métropolitaine, 92300, France"
+      },
+      "latitude": 48.8922007,
+      "longitude": 2.2982367,
+      "website": "https://www.e.leclerc/mag/e-leclerc-levallois",
+      "openingHours": "Mo-Sa 09:00-21:00; Su 09:00-20:00",
+      "osm": {
+        "type": "way",
+        "id": 977490397,
+        "url": "https://www.openstreetmap.org/way/977490397"
+      },
+      "catalogs": [
+        {
+          "collector": "open-prices",
+          "status": "AVAILABLE",
+          "mapping": "EXACT",
+          "merchantId": "WAY/977490397",
+          "url": null,
+          "reason": null
+        },
+        {
+          "collector": "leclerc-prospectus",
+          "status": "AVAILABLE",
+          "mapping": "INFERRED",
+          "merchantId": "e-leclerc-levallois",
+          "url": "https://www.e.leclerc/mag/e-leclerc-levallois",
+          "reason": "Catalogue déduit de la page magasin e.leclerc (tag OSM website) ; promotions et mises en avant uniquement"
+        },
+        {
+          "collector": "leclerc-drive",
+          "status": "UNAVAILABLE",
+          "mapping": "UNRESOLVED",
+          "merchantId": null,
+          "url": "https://www.e.leclerc/mag/e-leclerc-levallois",
+          "reason": "Catalogue non identifié : leclercdrive.fr répond 403 (protection DataDome) aux requêtes HTTP et à un navigateur headless standard ; e.leclerc n'expose que le catalogue national non alimentaire"
+        }
+      ],
+      "priceLookupAvailable": true,
+      "source": "OpenStreetMap (Nominatim)",
+      "updatedAt": "2026-12-01T14:35:35.233Z"
+    },
+    {
+      "storeId": "carrefour-w239322696",
+      "chain": "carrefour",
+      "chainLabel": "Carrefour",
+      "name": "Carrefour Express",
+      "format": "EXPRESS",
+      "address": {
+        "street": "Rue Lamartine",
+        "postcode": "75009",
+        "city": "Paris",
+        "display": "Carrefour Express, Rue Lamartine, Quartier de Rochechouart, Paris 9e Arrondissement, Paris, Île-de-France, France métropolitaine, 75009, France"
+      },
+      "latitude": 48.8765918,
+      "longitude": 2.3442182,
+      "website": "https://www.carrefour.fr/magasin/city-paris-lamartine-2",
+      "openingHours": "Mo-Sa 08:00-22:00; Su 09:00-13:00",
+      "osm": {
+        "type": "way",
+        "id": 239322696,
+        "url": "https://www.openstreetmap.org/way/239322696"
+      },
+      "catalogs": [
+        {
+          "collector": "open-prices",
+          "status": "AVAILABLE",
+          "mapping": "EXACT",
+          "merchantId": "WAY/239322696",
+          "url": null,
+          "reason": null
+        },
+        {
+          "collector": "carrefour-drive",
+          "status": "UNAVAILABLE",
+          "mapping": "INFERRED",
+          "merchantId": "city-paris-lamartine-2",
+          "url": "https://www.carrefour.fr/magasin/city-paris-lamartine-2",
+          "reason": "Identifiant déduit du site du magasin (tag OSM), non vérifié : carrefour.fr répond 403 (challenge Cloudflare « Vérifions que vous n'êtes pas un robot ») aux requêtes HTTP et à un navigateur headless standard"
+        }
+      ],
+      "priceLookupAvailable": true,
+      "source": "OpenStreetMap (Nominatim)",
+      "updatedAt": "2026-12-01T14:35:35.233Z"
+    }
+  ],
+  "sources": [
+    {
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "status": "OK",
+      "fromCache": false,
+      "collectedAt": "2026-12-01T14:35:35.252Z",
+      "durationMs": 887,
+      "resultCount": 33,
+      "message": null
+    },
+    {
+      "storeId": "leclerc-w74471994",
+      "collector": "leclerc-prospectus",
+      "status": "OK",
+      "fromCache": false,
+      "collectedAt": "2026-12-01T14:35:35.252Z",
+      "durationMs": 599,
+      "resultCount": 2,
+      "message": null
+    },
+    {
+      "storeId": "leclerc-w74471994",
+      "collector": "leclerc-drive",
+      "status": "UNAVAILABLE",
+      "fromCache": false,
+      "collectedAt": null,
+      "durationMs": 0,
+      "resultCount": 0,
+      "message": "Catalogue non identifié : leclercdrive.fr répond 403 (protection DataDome) aux requêtes HTTP et à un navigateur headless standard ; e.leclerc n'expose que le catalogue national non alimentaire"
+    },
+    {
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "status": "OK",
+      "fromCache": false,
+      "collectedAt": "2026-12-01T14:35:35.252Z",
+      "durationMs": 824,
+      "resultCount": 16,
+      "message": null
+    },
+    {
+      "storeId": "carrefour-n6738523599",
+      "collector": "carrefour-drive",
+      "status": "UNAVAILABLE",
+      "fromCache": false,
+      "collectedAt": null,
+      "durationMs": 0,
+      "resultCount": 0,
+      "message": "Identifiant déduit du site du magasin (tag OSM), non vérifié : carrefour.fr répond 403 (challenge Cloudflare « Vérifions que vous n'êtes pas un robot ») aux requêtes HTTP et à un navigateur headless standard"
+    },
+    {
+      "storeId": "leclerc-w977490397",
+      "collector": "open-prices",
+      "status": "OK",
+      "fromCache": false,
+      "collectedAt": "2026-12-01T14:35:35.252Z",
+      "durationMs": 844,
+      "resultCount": 3,
+      "message": null
+    },
+    {
+      "storeId": "leclerc-w977490397",
+      "collector": "leclerc-prospectus",
+      "status": "OK",
+      "fromCache": false,
+      "collectedAt": "2026-12-01T14:35:35.252Z",
+      "durationMs": 690,
+      "resultCount": 2,
+      "message": null
+    },
+    {
+      "storeId": "leclerc-w977490397",
+      "collector": "leclerc-drive",
+      "status": "UNAVAILABLE",
+      "fromCache": false,
+      "collectedAt": null,
+      "durationMs": 0,
+      "resultCount": 0,
+      "message": "Catalogue non identifié : leclercdrive.fr répond 403 (protection DataDome) aux requêtes HTTP et à un navigateur headless standard ; e.leclerc n'expose que le catalogue national non alimentaire"
+    },
+    {
+      "storeId": "carrefour-w239322696",
+      "collector": "open-prices",
+      "status": "EMPTY",
+      "fromCache": false,
+      "collectedAt": "2026-12-01T14:35:35.252Z",
+      "durationMs": 824,
+      "resultCount": 0,
+      "message": null
+    },
+    {
+      "storeId": "carrefour-w239322696",
+      "collector": "carrefour-drive",
+      "status": "UNAVAILABLE",
+      "fromCache": false,
+      "collectedAt": null,
+      "durationMs": 0,
+      "resultCount": 0,
+      "message": "Identifiant déduit du site du magasin (tag OSM), non vérifié : carrefour.fr répond 403 (challenge Cloudflare « Vérifions que vous n'êtes pas un robot ») aux requêtes HTTP et à un navigateur headless standard"
+    }
+  ],
+  "results": [
+    {
+      "rank": 1,
+      "resultId": "leclerc-w74471994:open-prices:3661112091767",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112091767",
+      "ean": "3661112091767",
+      "name": "Viande Hachée Pur Bœuf 5% MG",
+      "brand": "Marque Repère",
+      "description": null,
+      "category": "fr:Bœuf hachée",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 5
+      },
+      "quantity": 500,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "500 g",
+      "price": {
+        "regular": 8.09,
+        "effective": 8.09,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 16.18,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 16.18,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [
+        {
+          "type": "CONDITIONAL",
+          "label": "Remise par quantité",
+          "promoPrice": 6.067,
+          "condition": {
+            "description": "Achat de plusieurs unités (conditions exactes non précisées)"
+          },
+          "observedOn": "2026-02-14",
+          "applied": false,
+          "notAppliedReason": "VALIDITY_UNKNOWN"
+        }
+      ],
+      "match": {
+        "level": "EQUIVALENT",
+        "score": 0.55,
+        "checked": [
+          "fatPercentage",
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": []
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112091767",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218820",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218820",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "resultId": "leclerc-w74471994:open-prices:3661112092108",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112092108",
+      "ean": "3661112092108",
+      "name": "Viande hachée pur boeuf 5%",
+      "brand": "Férial",
+      "description": null,
+      "category": "en:ground-meat-preparations",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 5
+      },
+      "quantity": 350,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "350 g",
+      "price": {
+        "regular": 5.71,
+        "effective": 5.71,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 16.31,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 16.31,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "EQUIVALENT",
+        "score": 0.55,
+        "checked": [
+          "fatPercentage",
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": []
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112092108",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/219553",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:219553",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "resultId": "leclerc-w74471994:open-prices:3661112090609",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112090609",
+      "ean": "3661112090609",
+      "name": "Steak haché pur bœuf 5%",
+      "brand": "Marque Repère",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 5
+      },
+      "quantity": 250,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "250 g",
+      "price": {
+        "regular": 4.49,
+        "effective": 4.49,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 17.96,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 17.96,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "EQUIVALENT",
+        "score": 1,
+        "checked": [
+          "fatPercentage",
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": []
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112090609",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218723",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218723",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "resultId": "leclerc-w74471994:open-prices:3661112092313",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112092313",
+      "ean": "3661112092313",
+      "name": "Steak haché pur boeuf 5%",
+      "brand": "Marque Repère",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 5
+      },
+      "quantity": 125,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "125g",
+      "price": {
+        "regular": 2.49,
+        "effective": 2.49,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 19.92,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 19.92,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "EQUIVALENT",
+        "score": 1,
+        "checked": [
+          "fatPercentage",
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": []
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112092313",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/219446",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:219446",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "resultId": "leclerc-w74471994:open-prices:3661112092344",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112092344",
+      "ean": "3661112092344",
+      "name": "Steak hache 5%MG",
+      "brand": "Marque Repère",
+      "description": null,
+      "category": "en:minced-beef-steak-with-5-fat",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 5
+      },
+      "quantity": 125,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "125 g",
+      "price": {
+        "regular": 2.55,
+        "effective": 2.55,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 20.4,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 20.4,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "EQUIVALENT",
+        "score": 1,
+        "checked": [
+          "fatPercentage",
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": []
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112092344",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/219447",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:219447",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "resultId": "leclerc-w74471994:open-prices:3181232220453",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3181232220453",
+      "ean": "3181232220453",
+      "name": "Steaks hachés 5% pur Boeuf",
+      "brand": "CHARAL",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 5
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g",
+      "price": {
+        "regular": 9.22,
+        "effective": 9.22,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 23.05,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 23.05,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "EQUIVALENT",
+        "score": 1,
+        "checked": [
+          "fatPercentage",
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": []
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232220453",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/219442",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:219442",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "resultId": "carrefour-n6738523599:open-prices:3245415851435",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3245415851435",
+      "ean": "3245415851435",
+      "name": "Steak haché pur bœuf 5% MG",
+      "brand": "Carrefour",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 5
+      },
+      "quantity": 125,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "125 g",
+      "price": {
+        "regular": 2.99,
+        "effective": 2.99,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 23.92,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 23.92,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "EQUIVALENT",
+        "score": 1,
+        "checked": [
+          "fatPercentage",
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": []
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3245415851435",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/217229",
+        "observedAt": "2026-02-13",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:217229",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 291,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "resultId": "carrefour-n6738523599:open-prices:3181232220286",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3181232220286",
+      "ean": "3181232220286",
+      "name": "Steaks hachés 5%MG",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 5
+      },
+      "quantity": 260,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "2 x 130 g",
+      "price": {
+        "regular": 6.99,
+        "effective": 6.99,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 26.88,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 26.88,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "EQUIVALENT",
+        "score": 1,
+        "checked": [
+          "fatPercentage",
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": []
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232220286",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/286183",
+        "observedAt": "2026-06-12",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:286183",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 172,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "resultId": "leclerc-w74471994:open-prices:3760109522250",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3760109522250",
+      "ean": "3760109522250",
+      "name": "Steaks hachés",
+      "brand": "ECO+",
+      "description": null,
+      "category": "en:frozen-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 1000,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "1kg (10x100g)",
+      "price": {
+        "regular": 9.16,
+        "effective": 9.16,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 9.16,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 9.16,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3760109522250",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/204457",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:204457",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "resultId": "leclerc-w74471994:open-prices:3181232519755",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3181232519755",
+      "ean": "3181232519755",
+      "name": "Hachés au boeuf format familial",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:frozen-ground-beef-preparations",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 1600,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "1,6 kg",
+      "price": {
+        "regular": 19.05,
+        "effective": 19.05,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 11.91,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 11.91,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.65,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232519755",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/205827",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:205827",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 11,
+      "resultId": "carrefour-n6738523599:open-prices:3181232519755",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3181232519755",
+      "ean": "3181232519755",
+      "name": "Hachés au boeuf format familial",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:frozen-ground-beef-preparations",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 1600,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "1,6 kg",
+      "price": {
+        "regular": 19.39,
+        "effective": 19.39,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 12.12,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 12.12,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.65,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232519755",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/191922",
+        "observedAt": "2026-01-26",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:191922",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 309,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 12,
+      "resultId": "leclerc-w74471994:open-prices:3760109520133",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3760109520133",
+      "ean": "3760109520133",
+      "name": "Viande Hachée 100% pur boeuf",
+      "brand": "Eco+",
+      "description": null,
+      "category": "en:ground-beef-meats",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 800,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "800 g",
+      "price": {
+        "regular": 9.93,
+        "effective": 9.93,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 12.41,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 12.41,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.425,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3760109520133",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/204425",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:204425",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 13,
+      "resultId": "leclerc-w977490397:open-prices:3760109520133",
+      "storeId": "leclerc-w977490397",
+      "collector": "open-prices",
+      "productId": "3760109520133",
+      "ean": "3760109520133",
+      "name": "Viande Hachée 100% pur boeuf",
+      "brand": "Eco+",
+      "description": null,
+      "category": "en:ground-beef-meats",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 800,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "800 g",
+      "price": {
+        "regular": 9.93,
+        "effective": 9.93,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 12.41,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 12.41,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.425,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3760109520133",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/258984",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:258984",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 14,
+      "resultId": "carrefour-n6738523599:open-prices:3181232519472",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3181232519472",
+      "ean": "3181232519472",
+      "name": "Boeuf haché",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:ground-beef-preparations",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 600,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "600 g",
+      "price": {
+        "regular": 7.99,
+        "effective": 7.99,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 13.32,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 13.32,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.65,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232519472",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/191827",
+        "observedAt": "2026-01-26",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:191827",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 309,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 15,
+      "resultId": "leclerc-w74471994:open-prices:3661112081126",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112081126",
+      "ean": "3661112081126",
+      "name": "Viande hachée pur boeuf 15% mat gr",
+      "brand": "Marque Repère",
+      "description": null,
+      "category": "en:ground-beef-meats",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g",
+      "price": {
+        "regular": 5.49,
+        "effective": 5.49,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 13.73,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 13.73,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.275,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112081126",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/204424",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:204424",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 16,
+      "resultId": "leclerc-w977490397:open-prices:3661112081126",
+      "storeId": "leclerc-w977490397",
+      "collector": "open-prices",
+      "productId": "3661112081126",
+      "ean": "3661112081126",
+      "name": "Viande hachée pur boeuf 15% mat gr",
+      "brand": "Marque Repère",
+      "description": null,
+      "category": "en:ground-beef-meats",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g",
+      "price": {
+        "regular": 5.49,
+        "effective": 5.49,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 13.73,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 13.73,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.275,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112081126",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218274",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218274",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 17,
+      "resultId": "leclerc-w74471994:open-prices:3661112092078",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112092078",
+      "ean": "3661112092078",
+      "name": "Boeuf Haché (85% de Maigre / 15% de Matières Grasses)",
+      "brand": "Ferial",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15
+      },
+      "quantity": 800,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "8 x 100g",
+      "price": {
+        "regular": 11.15,
+        "effective": 11.15,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 13.94,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 13.94,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.5,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112092078",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218728",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218728",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 18,
+      "resultId": "leclerc-w74471994:open-prices:3661112092139",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112092139",
+      "ean": "3661112092139",
+      "name": "Viande Hachée Pur Bœuf (20% MG)",
+      "brand": "Marque Repère",
+      "description": null,
+      "category": "en:ground-beef-meats",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 20
+      },
+      "quantity": 700,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "700 g",
+      "price": {
+        "regular": 9.85,
+        "effective": 9.85,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 14.07,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 14.07,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.275,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112092139",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218717",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218717",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 19,
+      "resultId": "leclerc-w74471994:open-prices:3512690000163",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3512690000163",
+      "ean": "3512690000163",
+      "name": "Le steak haché 100% boeuf",
+      "brand": "Isla Délice",
+      "description": null,
+      "category": "en:minced-beef-steak-with-20-fat",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 800,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "10 * 80 g (800 g)",
+      "price": {
+        "regular": 11.55,
+        "effective": 11.55,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 14.44,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 14.44,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3512690000163",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/254492",
+        "observedAt": "2026-03-28",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:254492",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 248,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 20,
+      "resultId": "carrefour-n6738523599:open-prices:3245415992251",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3245415992251",
+      "ean": "3245415992251",
+      "name": "Haché au boeuf",
+      "brand": "Simpl",
+      "description": null,
+      "category": "en:fresh-ground-beef-preparations",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 200,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "200g",
+      "price": {
+        "regular": 2.99,
+        "effective": 2.99,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 14.95,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 14.95,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.65,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3245415992251",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/217225",
+        "observedAt": "2026-02-13",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:217225",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 291,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 21,
+      "resultId": "leclerc-w74471994:leclerc-prospectus:3463490001822",
+      "storeId": "leclerc-w74471994",
+      "collector": "leclerc-prospectus",
+      "productId": "3463490001822",
+      "ean": "3463490001822",
+      "name": "8 STEAKS HACHÉS PUR BŒUF FAÇON BOUCHÈRE 15% MAT.GR. SURGELÉ",
+      "brand": "CONVIVIAL",
+      "description": "8 x 100 g (800 g). Le kg : 15 €",
+      "category": null,
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15,
+        "storageType": "frozen"
+      },
+      "quantity": 800,
+      "unit": "g",
+      "packCount": 8,
+      "packaging": "8 x 100 g (800 g). Le kg : 15 €",
+      "price": {
+        "regular": 12,
+        "effective": 12,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 15,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 15,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.725,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G126G/1892",
+      "imageUrl": "https://nos-catalogues-promos-v2.e.leclerc/media/d24b17d32e5e1c5b6d007bc7d4fe686d",
+      "source": {
+        "name": "Prospectus E.Leclerc CLICHY — Préparatifs des fêtes",
+        "kind": "MERCHANT_SITE",
+        "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G126G/1892",
+        "observedAt": "2026-12-01",
+        "proofType": "CATALOGUE",
+        "reference": "leclerc-prospectus:26G126G:1892:7b1b24edfb52313cfdf5d2794c99eb70",
+        "validFrom": "2026-12-01",
+        "validTo": "2026-12-12",
+        "collectedAt": "2026-12-01T14:35:35.539Z",
+        "ageDays": 0,
+        "stale": false
+      },
+      "quality": {
+        "flags": []
+      }
+    },
+    {
+      "rank": 22,
+      "resultId": "leclerc-w977490397:leclerc-prospectus:3463490001822",
+      "storeId": "leclerc-w977490397",
+      "collector": "leclerc-prospectus",
+      "productId": "3463490001822",
+      "ean": "3463490001822",
+      "name": "8 STEAKS HACHÉS PUR BŒUF FAÇON BOUCHÈRE 15% MAT.GR. SURGELÉ",
+      "brand": "CONVIVIAL",
+      "description": "8 x 100 g (800 g). Le kg : 15 €",
+      "category": null,
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15,
+        "storageType": "frozen"
+      },
+      "quantity": 800,
+      "unit": "g",
+      "packCount": 8,
+      "packaging": "8 x 100 g (800 g). Le kg : 15 €",
+      "price": {
+        "regular": 12,
+        "effective": 12,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 15,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 15,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.725,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G126G/0992",
+      "imageUrl": "https://nos-catalogues-promos-v2.e.leclerc/media/d24b17d32e5e1c5b6d007bc7d4fe686d",
+      "source": {
+        "name": "Prospectus E.Leclerc LEVALLOIS — Préparatifs des fêtes",
+        "kind": "MERCHANT_SITE",
+        "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G126G/0992",
+        "observedAt": "2026-12-01",
+        "proofType": "CATALOGUE",
+        "reference": "leclerc-prospectus:26G126G:0992:7b1b24edfb52313cfdf5d2794c99eb70",
+        "validFrom": "2026-12-01",
+        "validTo": "2026-12-12",
+        "collectedAt": "2026-12-01T14:35:35.614Z",
+        "ageDays": 0,
+        "stale": false
+      },
+      "quality": {
+        "flags": []
+      }
+    },
+    {
+      "rank": 23,
+      "resultId": "leclerc-w74471994:open-prices:3181232519137",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3181232519137",
+      "ean": "3181232519137",
+      "name": "Steak haché Charal authentique",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:frozen-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 1000,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "1 kg (8 * 125 g)",
+      "price": {
+        "regular": 15.38,
+        "effective": 15.38,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 15.38,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 15.38,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232519137",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/206082",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:206082",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 24,
+      "resultId": "leclerc-w74471994:open-prices:3661112090616",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112090616",
+      "ean": "3661112090616",
+      "name": "2 steaks hachés pur bœuf façon bouchère (15% MG)",
+      "brand": "Férial",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15
+      },
+      "quantity": 250,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "2 * 125 g (250 g)",
+      "price": {
+        "regular": 3.99,
+        "effective": 3.99,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 15.96,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 15.96,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.725,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112090616",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218848",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218848",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 25,
+      "resultId": "leclerc-w74471994:open-prices:3661112081195",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112081195",
+      "ean": "3661112081195",
+      "name": "Steaks hachés 100% charolais x 4",
+      "brand": "Marque Repère",
+      "description": null,
+      "category": "en:frozen-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g",
+      "price": {
+        "regular": 6.39,
+        "effective": 6.39,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 15.98,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 15.98,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112081195",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/204429",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:204429",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 26,
+      "resultId": "carrefour-n6738523599:open-prices:3560071234140",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3560071234140",
+      "ean": "3560071234140",
+      "name": "Steak Blé, soja",
+      "brand": "Carrefour Sensation",
+      "description": null,
+      "category": "en:patties-from-soy-and-or-wheat-proteins",
+      "attributes": {
+        "animal": "plant"
+      },
+      "quantity": 180,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "180 g (2 x 90 g)",
+      "price": {
+        "regular": 2.89,
+        "effective": 2.89,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 16.06,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 16.06,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.225,
+        "checked": [],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3560071234140",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/217221",
+        "observedAt": "2026-02-13",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:217221",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 291,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 27,
+      "resultId": "leclerc-w74471994:open-prices:3181231001367",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3181231001367",
+      "ean": "3181231001367",
+      "name": "Haché de Boeuf",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:frozen-ground-beef-preparations",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400g",
+      "price": {
+        "regular": 6.79,
+        "effective": 6.79,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 16.98,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 16.98,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.65,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181231001367",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/206080",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:206080",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 28,
+      "resultId": "leclerc-w74471994:open-prices:3175681262287",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3175681262287",
+      "ean": "3175681262287",
+      "name": "Steak végétal",
+      "brand": "Céréal Bio",
+      "description": null,
+      "category": "en:soy-steak",
+      "attributes": {
+        "animal": "plant"
+      },
+      "quantity": 160,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "160 g",
+      "price": {
+        "regular": 2.76,
+        "effective": 2.76,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 17.25,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 17.25,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.225,
+        "checked": [],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3175681262287",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/243724",
+        "observedAt": "2026-03-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:243724",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 262,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 29,
+      "resultId": "leclerc-w74471994:open-prices:3181238998219",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3181238998219",
+      "ean": "3181238998219",
+      "name": "Steack haché pur bœuf",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 200,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "200 g",
+      "price": {
+        "regular": 3.45,
+        "effective": 3.45,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 17.25,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 17.25,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.65,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181238998219",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218738",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218738",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 30,
+      "resultId": "leclerc-w74471994:open-prices:3661112851026",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112851026",
+      "ean": "3661112851026",
+      "name": "Steak Haché Façon Bouchère",
+      "brand": "Marque Repère",
+      "description": null,
+      "category": "en:ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 250,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "2 x 125 g",
+      "price": {
+        "regular": 4.49,
+        "effective": 4.49,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 17.96,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 17.96,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112851026",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218727",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218727",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 31,
+      "resultId": "leclerc-w74471994:open-prices:3661112851033",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112851033",
+      "ean": "3661112851033",
+      "name": "Steak haché façon bouchère",
+      "brand": "Marque Repère",
+      "description": null,
+      "category": "en:minced-beef-steak-with-15-fat",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g",
+      "price": {
+        "regular": 7.29,
+        "effective": 7.29,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 18.23,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 18.23,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112851033",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/206081",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:206081",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 32,
+      "resultId": "carrefour-n6738523599:open-prices:3560070816903",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3560070816903",
+      "ean": "3560070816903",
+      "name": "Steaks hachés façon bouchère",
+      "brand": "Carrefour",
+      "description": null,
+      "category": "en:minced-beef-steak-with-15-fat",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 480,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "480 g (4 x 120 g)",
+      "price": {
+        "regular": 8.79,
+        "effective": 8.79,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 18.31,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 18.31,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3560070816903",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/191835",
+        "observedAt": "2026-01-26",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:191835",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 309,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 33,
+      "resultId": "carrefour-n6738523599:open-prices:3245415851374",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3245415851374",
+      "ean": "3245415851374",
+      "name": "Steak haché",
+      "brand": "Carrefour",
+      "description": null,
+      "category": "en:viandes-fraîches",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 250,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "2 x 125 g",
+      "price": {
+        "regular": 4.59,
+        "effective": 4.59,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 18.36,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 18.36,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3245415851374",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/217224",
+        "observedAt": "2026-02-13",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:217224",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 291,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 34,
+      "resultId": "leclerc-w74471994:open-prices:3760324300015",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3760324300015",
+      "ean": "3760324300015",
+      "name": "2 Steaks végétaux et gourmands",
+      "brand": "HappyVore",
+      "description": null,
+      "category": "en:vegan-patties",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 200,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "200 g",
+      "price": {
+        "regular": 3.68,
+        "effective": 3.68,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 18.4,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 18.4,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.225,
+        "checked": [],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3760324300015",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/226447",
+        "observedAt": "2026-02-21",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:226447",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 283,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 35,
+      "resultId": "leclerc-w74471994:open-prices:3512690007865",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3512690007865",
+      "ean": "3512690007865",
+      "name": "Steak haché",
+      "brand": "Isla Délice",
+      "description": null,
+      "category": "en:ground-beef-preparations",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 480,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "480 g",
+      "price": {
+        "regular": 8.92,
+        "effective": 8.92,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 18.58,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 18.58,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3512690007865",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/254618",
+        "observedAt": "2026-03-28",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:254618",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 248,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 36,
+      "resultId": "carrefour-n6738523599:open-prices:3560070427918",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3560070427918",
+      "ean": "3560070427918",
+      "name": "Le Charolais 4 steaks hachés Façon Bouchère",
+      "brand": "Carrefour",
+      "description": null,
+      "category": "en:frozen-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 480,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "480 g (4 x 120 g)",
+      "price": {
+        "regular": 8.99,
+        "effective": 8.99,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 18.73,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 18.73,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3560070427918",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/191831",
+        "observedAt": "2026-01-26",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:191831",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 309,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 37,
+      "resultId": "leclerc-w74471994:leclerc-prospectus:3265980147344",
+      "storeId": "leclerc-w74471994",
+      "collector": "leclerc-prospectus",
+      "productId": "3265980147344",
+      "ean": "3265980147344",
+      "name": "4 steaks hachés façon bouchère bio 15% Mat.Gr. offre découverte",
+      "brand": "SOURIRES DE CAMPAGNE",
+      "description": "400 g.Le kg : 19,93 €. Egalement disponible au même prix : Viande hachée pur bœuf bio 15% Mat.Gr.",
+      "category": "Bio",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15,
+        "organic": true
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g.Le kg : 19,93 €.",
+      "price": {
+        "regular": 7.97,
+        "effective": 7.97,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 19.93,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 19.93,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.725,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/1892",
+      "imageUrl": "https://nos-catalogues-promos-v2.e.leclerc/media/c17c65b166d6dd9f9ea08f55578965aa",
+      "source": {
+        "name": "Prospectus E.Leclerc CLICHY — Aux petits soins !",
+        "kind": "MERCHANT_SITE",
+        "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/1892",
+        "observedAt": "2026-12-01",
+        "proofType": "CATALOGUE",
+        "reference": "leclerc-prospectus:26G125G:1892:241f957070956a69db5559c68a7d9879",
+        "validFrom": "2026-11-24",
+        "validTo": "2026-12-05",
+        "collectedAt": "2026-12-01T14:35:35.651Z",
+        "ageDays": 0,
+        "stale": false
+      },
+      "quality": {
+        "flags": []
+      }
+    },
+    {
+      "rank": 38,
+      "resultId": "leclerc-w977490397:leclerc-prospectus:3265980147344",
+      "storeId": "leclerc-w977490397",
+      "collector": "leclerc-prospectus",
+      "productId": "3265980147344",
+      "ean": "3265980147344",
+      "name": "4 steaks hachés façon bouchère bio 15% Mat.Gr. offre découverte",
+      "brand": "SOURIRES DE CAMPAGNE",
+      "description": "400 g.Le kg : 19,93 €. Egalement disponible au même prix : Viande hachée pur bœuf bio 15% Mat.Gr.",
+      "category": "Bio",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15,
+        "organic": true
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g.Le kg : 19,93 €.",
+      "price": {
+        "regular": 7.97,
+        "effective": 7.97,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 19.93,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 19.93,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.725,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/0992",
+      "imageUrl": "https://nos-catalogues-promos-v2.e.leclerc/media/c17c65b166d6dd9f9ea08f55578965aa",
+      "source": {
+        "name": "Prospectus E.Leclerc LEVALLOIS — Aux petits soins !",
+        "kind": "MERCHANT_SITE",
+        "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/0992",
+        "observedAt": "2026-12-01",
+        "proofType": "CATALOGUE",
+        "reference": "leclerc-prospectus:26G125G:0992:241f957070956a69db5559c68a7d9879",
+        "validFrom": "2026-11-24",
+        "validTo": "2026-12-05",
+        "collectedAt": "2026-12-01T14:35:35.664Z",
+        "ageDays": 0,
+        "stale": false
+      },
+      "quality": {
+        "flags": []
+      }
+    },
+    {
+      "rank": 39,
+      "resultId": "leclerc-w74471994:open-prices:3181232520447",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3181232520447",
+      "ean": "3181232520447",
+      "name": "Steaks hachés façon bouchère",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 440,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "4 x 110 g",
+      "price": {
+        "regular": 8.92,
+        "effective": 8.92,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 20.27,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 20.27,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232520447",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/204434",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:204434",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 40,
+      "resultId": "leclerc-w74471994:open-prices:3661112850203",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112850203",
+      "ean": "3661112850203",
+      "name": "Viande hachée bio 15% Mat. Gr.",
+      "brand": "Bio Village",
+      "description": null,
+      "category": "en:beef",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15,
+        "organic": true
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g",
+      "price": {
+        "regular": 8.15,
+        "effective": 8.15,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 20.38,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 20.38,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.275,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112850203",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/204426",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:204426",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 41,
+      "resultId": "leclerc-w977490397:open-prices:3661112850203",
+      "storeId": "leclerc-w977490397",
+      "collector": "open-prices",
+      "productId": "3661112850203",
+      "ean": "3661112850203",
+      "name": "Viande hachée bio 15% Mat. Gr.",
+      "brand": "Bio Village",
+      "description": null,
+      "category": "en:beef",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15,
+        "organic": true
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g",
+      "price": {
+        "regular": 8.15,
+        "effective": 8.15,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 20.38,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 20.38,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.275,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112850203",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/217839",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:217839",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 42,
+      "resultId": "carrefour-n6738523599:open-prices:3560071152161",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3560071152161",
+      "ean": "3560071152161",
+      "name": "4 Steaks hachés race Aubrac",
+      "brand": "Carrefour",
+      "description": null,
+      "category": "en:frozen-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 560,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "560 g e",
+      "price": {
+        "regular": 11.45,
+        "effective": 11.45,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 20.45,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 20.45,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3560071152161",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/191924",
+        "observedAt": "2026-01-26",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:191924",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 309,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 43,
+      "resultId": "leclerc-w74471994:open-prices:3661112081065",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112081065",
+      "ean": "3661112081065",
+      "name": "4 Steaks hachés, pur boeuf",
+      "brand": "Bio Village",
+      "description": null,
+      "category": "en:frozen-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g",
+      "price": {
+        "regular": 8.3,
+        "effective": 8.3,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 20.75,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 20.75,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112081065",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/204431",
+        "observedAt": "2026-02-07",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:204431",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 297,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 44,
+      "resultId": "carrefour-n6738523599:open-prices:3245415851442",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3245415851442",
+      "ean": "3245415851442",
+      "name": "Steak haché pur boeuf",
+      "brand": "Carrefour",
+      "description": null,
+      "category": "en:ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 250,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "250 g",
+      "price": {
+        "regular": 5.19,
+        "effective": 5.19,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 20.76,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 20.76,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3245415851442",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218399",
+        "observedAt": "2026-02-13",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218399",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 291,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 45,
+      "resultId": "leclerc-w74471994:open-prices:3181232220569",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3181232220569",
+      "ean": "3181232220569",
+      "name": "4 Steaks hachés",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400g",
+      "price": {
+        "regular": 8.95,
+        "effective": 8.95,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 22.38,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 22.38,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232220569",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/219445",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:219445",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 46,
+      "resultId": "carrefour-n6738523599:open-prices:3245414151017",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3245414151017",
+      "ean": "3245414151017",
+      "name": "Steak haché pur boeuf",
+      "brand": "Carrefour",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 250,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "250 g (2 x 125 g)",
+      "price": {
+        "regular": 5.69,
+        "effective": 5.69,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 22.76,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 22.76,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3245414151017",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/283584",
+        "observedAt": "2026-06-12",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:283584",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 172,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 47,
+      "resultId": "carrefour-n6738523599:open-prices:3245413825919",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3245413825919",
+      "ean": "3245413825919",
+      "name": "4 Steaks hachés Pur bœuf 15% Mat. Gr.* *Pourcentage de matières grasses inférieur à 15%. Rapport collagène sur protéines de viande inférieur à 15%.",
+      "brand": "Carrefour BIO",
+      "description": null,
+      "category": "en:frozen-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g (4 x 100 g)",
+      "price": {
+        "regular": 9.45,
+        "effective": 9.45,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 23.63,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 23.63,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.725,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3245413825919",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/191834",
+        "observedAt": "2026-01-26",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:191834",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 309,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 48,
+      "resultId": "leclerc-w74471994:open-prices:3661112092085",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3661112092085",
+      "ean": "3661112092085",
+      "name": "4 steack hachés pur boeuf",
+      "brand": "Marque Repère",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g",
+      "price": {
+        "regular": 9.45,
+        "effective": 9.45,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 23.63,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 23.63,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.65,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3661112092085",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218722",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218722",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 49,
+      "resultId": "leclerc-w74471994:open-prices:3181232220538",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3181232220538",
+      "ean": "3181232220538",
+      "name": "Steaks hachés pur bœuf 15%MG",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15
+      },
+      "quantity": 260,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "2x130g",
+      "price": {
+        "regular": 6.16,
+        "effective": 6.16,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 23.69,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 23.69,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.725,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232220538",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218715",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218715",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 50,
+      "resultId": "carrefour-n6738523599:open-prices:3181232220538",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3181232220538",
+      "ean": "3181232220538",
+      "name": "Steaks hachés pur bœuf 15%MG",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15
+      },
+      "quantity": 260,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "2x130g",
+      "price": {
+        "regular": 6.55,
+        "effective": 6.55,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 25.19,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 25.19,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.725,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232220538",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/283580",
+        "observedAt": "2026-06-12",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:283580",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 172,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 51,
+      "resultId": "carrefour-n6738523599:open-prices:3181232220415",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3181232220415",
+      "ean": "3181232220415",
+      "name": "1 Steak haché XXL pur bœuf",
+      "brand": "Charal",
+      "description": null,
+      "category": "fr:Steak haché pur Boeuf",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 180,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "180 g",
+      "price": {
+        "regular": 4.6,
+        "effective": 4.6,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 25.56,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 25.56,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232220415",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/217897",
+        "observedAt": "2026-02-13",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:217897",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 291,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 52,
+      "resultId": "leclerc-w74471994:open-prices:3181232127608",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3181232127608",
+      "ean": "3181232127608",
+      "name": "Steacks Hachés Pur Boeuf",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:fresh-ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": 250,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "250 g (2 x 125 g)",
+      "price": {
+        "regular": 6.61,
+        "effective": 6.61,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 26.44,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 26.44,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.65,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232127608",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/218719",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:218719",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 53,
+      "resultId": "leclerc-w74471994:open-prices:3181232127653",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3181232127653",
+      "ean": "3181232127653",
+      "name": "Steak Hache 15%% 2X125G Ls,",
+      "brand": "Charal",
+      "description": null,
+      "category": "en:ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15
+      },
+      "quantity": 125,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "125 g",
+      "price": {
+        "regular": 4.19,
+        "effective": 4.19,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 33.52,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 33.52,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.725,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3181232127653",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/220252",
+        "observedAt": "2026-02-14",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:220252",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 290,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 54,
+      "resultId": "leclerc-w74471994:open-prices:3265980157282",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3265980157282",
+      "ean": "3265980157282",
+      "name": "Steak haché 15%MG HALAL",
+      "brand": "AL QASSA",
+      "description": null,
+      "category": "en:ground-beef-steaks",
+      "attributes": {
+        "animal": "beef",
+        "fatPercentage": 15
+      },
+      "quantity": null,
+      "unit": null,
+      "packCount": null,
+      "packaging": null,
+      "price": {
+        "regular": 3.99,
+        "effective": 3.99,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": null,
+        "regularNormalized": null
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.725,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [
+          "fatPercentage"
+        ],
+        "unknown": [],
+        "reason": "Critère(s) différent(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3265980157282",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/254228",
+        "observedAt": "2026-03-28",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:254228",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 248,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "UNKNOWN_QUANTITY",
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 55,
+      "resultId": "carrefour-n6738523599:open-prices:3245416079074",
+      "storeId": "carrefour-n6738523599",
+      "collector": "open-prices",
+      "productId": "3245416079074",
+      "ean": "3245416079074",
+      "name": "Steak haché",
+      "brand": null,
+      "description": null,
+      "category": "en:ground-beef-steaks",
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": null,
+      "unit": null,
+      "packCount": null,
+      "packaging": null,
+      "price": {
+        "regular": 6.29,
+        "effective": 6.29,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": null,
+        "regularNormalized": null
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3245416079074",
+      "imageUrl": null,
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/217228",
+        "observedAt": "2026-02-13",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:217228",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 291,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "UNKNOWN_QUANTITY",
+          "STALE_PRICE"
+        ]
+      }
+    },
+    {
+      "rank": 56,
+      "resultId": "leclerc-w74471994:open-prices:3265980157275",
+      "storeId": "leclerc-w74471994",
+      "collector": "open-prices",
+      "productId": "3265980157275",
+      "ean": "3265980157275",
+      "name": "HALAL steak haché 100% PUR BŒUF",
+      "brand": null,
+      "description": null,
+      "category": null,
+      "attributes": {
+        "animal": "beef"
+      },
+      "quantity": null,
+      "unit": null,
+      "packCount": null,
+      "packaging": null,
+      "price": {
+        "regular": 12.68,
+        "effective": 12.68,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": null,
+        "regularNormalized": null
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.875,
+        "checked": [
+          "animal"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "fatPercentage"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : fatPercentage"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://world.openfoodfacts.org/product/3265980157275",
+      "imageUrl": "https://images.openfoodfacts.org/images/products/326/598/015/7275/front_fr.3.400.jpg",
+      "source": {
+        "name": "Open Prices (Open Food Facts)",
+        "kind": "CROWDSOURCED",
+        "url": "https://prices.openfoodfacts.org/prices/254447",
+        "observedAt": "2026-03-28",
+        "proofType": "PRICE_TAG",
+        "reference": "open-prices:price:254447",
+        "collectedAt": "2026-12-01T14:35:35.252Z",
+        "ageDays": 248,
+        "stale": true
+      },
+      "quality": {
+        "flags": [
+          "UNKNOWN_QUANTITY",
+          "STALE_PRICE"
+        ]
+      }
+    }
+  ],
+  "cheapest": {
+    "resultId": "leclerc-w74471994:open-prices:3661112091767",
+    "storeId": "leclerc-w74471994",
+    "value": 16.18,
+    "measure": "PER_KG",
+    "criteria": {
+      "measure": "PER_KG",
+      "matchLevels": [
+        "IDENTICAL",
+        "EQUIVALENT"
+      ],
+      "promotions": "IMMEDIATE_ONLY",
+      "candidates": 8,
+      "tieBreakers": [
+        "packagePrice",
+        "matchScore",
+        "resultId"
+      ]
+    },
+    "explanation": "Prix EUR/kg le plus bas (16.18) parmi 8 produit(s) IDENTICAL/EQUIVALENT vendus au poids, réductions immédiates uniquement ; prix constaté le 2026-02-14 (Open Prices (Open Food Facts))."
+  },
+  "identicalGroups": [
+    {
+      "ean": "3181232519755",
+      "name": "Hachés au boeuf format familial",
+      "resultIds": [
+        "leclerc-w74471994:open-prices:3181232519755",
+        "carrefour-n6738523599:open-prices:3181232519755"
+      ],
+      "storeIds": [
+        "leclerc-w74471994",
+        "carrefour-n6738523599"
+      ],
+      "minPrice": 19.05,
+      "maxPrice": 19.39
+    },
+    {
+      "ean": "3760109520133",
+      "name": "Viande Hachée 100% pur boeuf",
+      "resultIds": [
+        "leclerc-w74471994:open-prices:3760109520133",
+        "leclerc-w977490397:open-prices:3760109520133"
+      ],
+      "storeIds": [
+        "leclerc-w74471994",
+        "leclerc-w977490397"
+      ],
+      "minPrice": 9.93,
+      "maxPrice": 9.93
+    },
+    {
+      "ean": "3661112081126",
+      "name": "Viande hachée pur boeuf 15% mat gr",
+      "resultIds": [
+        "leclerc-w74471994:open-prices:3661112081126",
+        "leclerc-w977490397:open-prices:3661112081126"
+      ],
+      "storeIds": [
+        "leclerc-w74471994",
+        "leclerc-w977490397"
+      ],
+      "minPrice": 5.49,
+      "maxPrice": 5.49
+    },
+    {
+      "ean": "3463490001822",
+      "name": "8 STEAKS HACHÉS PUR BŒUF FAÇON BOUCHÈRE 15% MAT.GR. SURGELÉ",
+      "resultIds": [
+        "leclerc-w74471994:leclerc-prospectus:3463490001822",
+        "leclerc-w977490397:leclerc-prospectus:3463490001822"
+      ],
+      "storeIds": [
+        "leclerc-w74471994",
+        "leclerc-w977490397"
+      ],
+      "minPrice": 12,
+      "maxPrice": 12
+    },
+    {
+      "ean": "3265980147344",
+      "name": "4 steaks hachés façon bouchère bio 15% Mat.Gr. offre découverte",
+      "resultIds": [
+        "leclerc-w74471994:leclerc-prospectus:3265980147344",
+        "leclerc-w977490397:leclerc-prospectus:3265980147344"
+      ],
+      "storeIds": [
+        "leclerc-w74471994",
+        "leclerc-w977490397"
+      ],
+      "minPrice": 7.97,
+      "maxPrice": 7.97
+    },
+    {
+      "ean": "3661112850203",
+      "name": "Viande hachée bio 15% Mat. Gr.",
+      "resultIds": [
+        "leclerc-w74471994:open-prices:3661112850203",
+        "leclerc-w977490397:open-prices:3661112850203"
+      ],
+      "storeIds": [
+        "leclerc-w74471994",
+        "leclerc-w977490397"
+      ],
+      "minPrice": 8.15,
+      "maxPrice": 8.15
+    },
+    {
+      "ean": "3181232220538",
+      "name": "Steaks hachés pur bœuf 15%MG",
+      "resultIds": [
+        "leclerc-w74471994:open-prices:3181232220538",
+        "carrefour-n6738523599:open-prices:3181232220538"
+      ],
+      "storeIds": [
+        "leclerc-w74471994",
+        "carrefour-n6738523599"
+      ],
+      "minPrice": 6.16,
+      "maxPrice": 6.55
+    }
+  ],
+  "summary": {
+    "resultCount": 56,
+    "equivalentCount": 8,
+    "similarCount": 48,
+    "notComparableExcluded": 0
+  },
+  "partial": true,
+  "errors": [
+    {
+      "storeId": "leclerc-w74471994",
+      "collector": "leclerc-drive",
+      "code": "UNAVAILABLE",
+      "message": "Catalogue non identifié : leclercdrive.fr répond 403 (protection DataDome) aux requêtes HTTP et à un navigateur headless standard ; e.leclerc n'expose que le catalogue national non alimentaire"
+    },
+    {
+      "storeId": "carrefour-n6738523599",
+      "collector": "carrefour-drive",
+      "code": "UNAVAILABLE",
+      "message": "Identifiant déduit du site du magasin (tag OSM), non vérifié : carrefour.fr répond 403 (challenge Cloudflare « Vérifions que vous n'êtes pas un robot ») aux requêtes HTTP et à un navigateur headless standard"
+    },
+    {
+      "storeId": "leclerc-w977490397",
+      "collector": "leclerc-drive",
+      "code": "UNAVAILABLE",
+      "message": "Catalogue non identifié : leclercdrive.fr répond 403 (protection DataDome) aux requêtes HTTP et à un navigateur headless standard ; e.leclerc n'expose que le catalogue national non alimentaire"
+    },
+    {
+      "storeId": "carrefour-w239322696",
+      "collector": "carrefour-drive",
+      "code": "UNAVAILABLE",
+      "message": "Identifiant déduit du site du magasin (tag OSM), non vérifié : carrefour.fr répond 403 (challenge Cloudflare « Vérifions que vous n'êtes pas un robot ») aux requêtes HTTP et à un navigateur headless standard"
+    }
+  ],
+  "limitations": [
+    "Les prix Open Prices sont des relevés participatifs datés (ticket ou étiquette) : vérifier `source.observedAt` et `source.stale`.",
+    "Les prospectus E.Leclerc (leclerc-prospectus) ne contiennent que les produits des catalogues en cours (promotions et mises en avant), valables sur la période `source.validFrom`/`validTo` : ce n'est pas l'intégralité du rayon.",
+    "Les catalogues Drive E.Leclerc, Carrefour et Super U ne sont pas interrogés (accès automatisé bloqué par les sites) : leurs sources sont signalées UNAVAILABLE.",
+    "Les promotions conditionnelles, fidélité ou de validité inconnue ne sont jamais appliquées au prix effectif.",
+    "Un prix unitaire invraisemblable pour la catégorie (quantité source probablement erronée) est signalé (`quality.flags`) et exclu du calcul du moins cher."
+  ]
+}

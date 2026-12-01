@@ -40,6 +40,8 @@ android {
             buildConfigField("String", "COGNITO_REDIRECT_URI", "\"kaddie-preprod://auth/callback\"")
             buildConfigField("String", "COGNITO_LOGOUT_URI", "\"kaddie-preprod://auth/logout\"")
             buildConfigField("String", "API_BASE_URL", "\"https://kaddie-api-preprod.cyrilmarchive.com/v1/\"")
+            // API Komparo (comparateur de prix) : accepte les jetons du pool Cognito Kaddie correspondant.
+            buildConfigField("String", "KOMPARO_API_BASE_URL", "\"https://komparo-api-preprod.cyrilmarchive.com/v1/\"")
             buildConfigField("String", "COGNITO_DOMAIN", "\"https://kaddie-auth-preprod.cyrilmarchive.com\"")
             buildConfigField("String", "COGNITO_CLIENT_ID", "\"2828tgigt5ckmqn9oqoknhfac5\"")
         }
@@ -52,6 +54,7 @@ android {
             buildConfigField("String", "COGNITO_REDIRECT_URI", "\"kaddie://auth/callback\"")
             buildConfigField("String", "COGNITO_LOGOUT_URI", "\"kaddie://auth/logout\"")
             buildConfigField("String", "API_BASE_URL", "\"https://kaddie-api.cyrilmarchive.com/v1/\"")
+            buildConfigField("String", "KOMPARO_API_BASE_URL", "\"https://komparo-api.cyrilmarchive.com/v1/\"")
             buildConfigField("String", "COGNITO_DOMAIN", "\"https://kaddie-auth.cyrilmarchive.com\"")
             buildConfigField("String", "COGNITO_CLIENT_ID", "\"1idl8aqbcettt4cr716n26i9sk\"")
         }

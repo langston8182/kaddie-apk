@@ -1,0 +1,14 @@
+{
+  "merchant": "E. LECLERC SAINTE EULALIE",
+  "purchasedOn": "2026-11-28",
+  "total": 13.19,
+  "sumOfLines": 13.19,
+  "lines": [
+    { "label": "Kiwi jaune lot de 3", "quantity": 1, "weightKg": null, "total": 1.65 },
+    { "label": "Beurre doux 250 g", "quantity": 1, "weightKg": null, "total": 2.6 },
+    { "label": "Lait demi-écrémé 1 L", "quantity": 6, "weightKg": null, "total": 6.9 },
+    { "label": "Pommes Gala", "quantity": 1, "weightKg": 0.512, "total": 2.04 }
+  ],
+  "warnings": [],
+  "reader": "bedrock"
+}

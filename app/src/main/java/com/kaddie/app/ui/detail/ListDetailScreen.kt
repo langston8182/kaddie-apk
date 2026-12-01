@@ -136,6 +136,8 @@ fun ListDetailScreen(
     groupByCategory: Boolean,
     onGroupByCategory: (Boolean) -> Unit,
     onBack: () -> Unit,
+    onComparePrices: () -> Unit = {},
+    onCompareItem: (ShoppingItem) -> Unit = {},
 ) {
     val header by viewModel.header.collectAsStateWithLifecycle()
     val listItems by viewModel.items.collectAsStateWithLifecycle()
@@ -224,6 +226,11 @@ fun ListDetailScreen(
                                 DropdownMenuItem(
                                     text = { Text("Importer un modèle…") },
                                     onClick = { menuOpen = false; importing = true },
+                                )
+                                DropdownMenuItem(
+                                    text = { Text("Comparer les prix de la liste") },
+                                    enabled = toBuy.isNotEmpty(),
+                                    onClick = { menuOpen = false; onComparePrices() },
                                 )
                                 DropdownMenuItem(
                                     text = { Text("Partager la liste") },
@@ -380,6 +387,7 @@ fun ListDetailScreen(
                 editing = null
                 viewModel.edit(target, quantity, unit, note, pinned)
             },
+            onComparePrices = { editing = null; onCompareItem(target) },
         )
     }
 
@@ -719,6 +727,7 @@ private fun EditItemDialog(
     item: ShoppingItem,
     onDismiss: () -> Unit,
     onConfirm: (Double, MeasureUnit, String, Boolean) -> Unit,
+    onComparePrices: () -> Unit,
 ) {
     var pinned by remember { mutableStateOf(item.isPinned) }
     var quantityText by remember { mutableStateOf(formatQuantity(item.quantity)) }
@@ -754,6 +763,9 @@ private fun EditItemDialog(
                 Row(Modifier.fillMaxWidth().heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
                     Text("📌  Épingler en haut de la liste", Modifier.weight(1f))
                     Switch(checked = pinned, onCheckedChange = { pinned = it })
+                }
+                if (!item.isPurchased) {
+                    TextButton(onClick = onComparePrices) { Text("🏷️  Comparer les prix") }
                 }
             }
         },

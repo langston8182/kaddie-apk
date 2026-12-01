@@ -34,6 +34,7 @@ import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.Store
 import androidx.compose.material.icons.filled.ShoppingCart
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
@@ -94,6 +95,7 @@ fun ListsScreen(
     onDynamicColor: (Boolean) -> Unit,
     onOpenList: (String) -> Unit,
     onOpenTemplates: () -> Unit = {},
+    onOpenStores: () -> Unit = {},
 ) {
     val summaries by viewModel.summaries.collectAsStateWithLifecycle()
     val templates by viewModel.templates.collectAsStateWithLifecycle()
@@ -115,6 +117,9 @@ fun ListsScreen(
                 actions = {
                     EnvironmentBadge()
                     SyncIndicator(syncState, onSyncNow)
+                    IconButton(onClick = onOpenStores) {
+                        Icon(Icons.Filled.Store, contentDescription = "Mes magasins (comparateur de prix)")
+                    }
                     IconButton(onClick = onOpenTemplates) {
                         Icon(Icons.Filled.Bookmarks, contentDescription = "Modèles")
                     }

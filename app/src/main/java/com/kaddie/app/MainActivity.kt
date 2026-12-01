@@ -25,8 +25,20 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import android.net.Uri
+import com.kaddie.app.domain.model.MeasureUnit
 import com.kaddie.app.ui.detail.ListDetailScreen
 import com.kaddie.app.ui.detail.ListDetailViewModel
+import com.kaddie.app.ui.prices.ItemPricesScreen
+import com.kaddie.app.ui.prices.ItemPricesViewModel
+import com.kaddie.app.ui.prices.ListPricesScreen
+import com.kaddie.app.ui.prices.ListPricesViewModel
+import com.kaddie.app.ui.prices.StoresScreen
+import com.kaddie.app.ui.receipts.ReceiptScanScreen
+import com.kaddie.app.ui.receipts.ReceiptScanViewModel
+import com.kaddie.app.ui.receipts.ReceiptsScreen
+import com.kaddie.app.ui.receipts.ReceiptsViewModel
+import com.kaddie.app.ui.prices.StoresViewModel
 import com.kaddie.app.ui.templates.TemplatesScreen
 import com.kaddie.app.ui.templates.TemplatesViewModel
 import com.kaddie.app.ui.lists.ListsScreen
@@ -106,6 +118,7 @@ private fun KaddieNavHost(container: AppContainer) {
                 onDynamicColor = container.settings::setDynamicColor,
                 onOpenList = { id -> navController.navigate("list/$id") },
                 onOpenTemplates = { navController.navigate("templates") },
+                onOpenStores = { navController.navigate("stores") },
             )
         }
         composable("templates") {
@@ -133,7 +146,91 @@ private fun KaddieNavHost(container: AppContainer) {
                 groupByCategory = settings.groupByCategory,
                 onGroupByCategory = container.settings::setGroupByCategory,
                 onBack = { navController.popBackStack() },
+                onComparePrices = { navController.navigate("list-prices/$listId") },
+                onCompareItem = { item -> navController.navigate(itemPricesRoute(item.name, item.remainingQuantity, item.unit)) },
+            )
+        }
+        composable("stores") {
+            val vm: StoresViewModel = viewModel(
+                factory = viewModelFactory {
+                    initializer { StoresViewModel(container.selectedStores, container.priceRemote, container.locationProvider, container.placeGeocoder) }
+                },
+            )
+            StoresScreen(
+                viewModel = vm,
+                onBack = { navController.popBackStack() },
+                onSignIn = { signIn() },
+                onOpenReceipts = { navController.navigate("receipts") },
+            )
+        }
+        composable("receipts") {
+            val vm: ReceiptsViewModel = viewModel(
+                factory = viewModelFactory { initializer { ReceiptsViewModel(container.receiptRemote, container.selectedStores) } },
+            )
+            ReceiptsScreen(
+                viewModel = vm,
+                onBack = { navController.popBackStack() },
+                onAdd = { navController.navigate("receipt-scan") },
+                onSignIn = { signIn() },
+            )
+        }
+        composable("receipt-scan") {
+            val vm: ReceiptScanViewModel = viewModel(
+                factory = viewModelFactory {
+                    initializer { ReceiptScanViewModel(container.receiptRemote, container.receiptDocuments, container.selectedStores) }
+                },
+            )
+            ReceiptScanScreen(
+                viewModel = vm,
+                onBack = { navController.popBackStack() },
+                onSaved = { navController.popBackStack() },
+                onSignIn = { signIn() },
+            )
+        }
+        composable(
+            route = "price/{query}?qty={qty}&unit={unit}",
+            arguments = listOf(
+                navArgument("query") { type = NavType.StringType },
+                navArgument("qty") { type = NavType.StringType; defaultValue = "" },
+                navArgument("unit") { type = NavType.StringType; defaultValue = "" },
+            ),
+        ) { entry ->
+            val query = entry.arguments?.getString("query").orEmpty()
+            val quantity = entry.arguments?.getString("qty")?.toDoubleOrNull()
+            val unit = entry.arguments?.getString("unit")?.takeIf { it.isNotEmpty() }?.let(MeasureUnit::fromCode)
+            val vm: ItemPricesViewModel = viewModel(
+                factory = viewModelFactory {
+                    initializer { ItemPricesViewModel(query, quantity, unit, container.selectedStores, container.priceRemote) }
+                },
+            )
+            ItemPricesScreen(
+                viewModel = vm,
+                onBack = { navController.popBackStack() },
+                onOpenStores = { navController.navigate("stores") },
+                onSignIn = { signIn() },
+            )
+        }
+        composable(
+            route = "list-prices/{listId}",
+            arguments = listOf(navArgument("listId") { type = NavType.StringType }),
+        ) { entry ->
+            val listId = requireNotNull(entry.arguments?.getString("listId"))
+            val vm: ListPricesViewModel = viewModel(
+                factory = viewModelFactory {
+                    initializer { ListPricesViewModel(listId, container.shoppingLists, container.selectedStores, container.compareList) }
+                },
+            )
+            ListPricesScreen(
+                viewModel = vm,
+                onBack = { navController.popBackStack() },
+                onOpenStores = { navController.navigate("stores") },
+                onOpenItem = { row -> navController.navigate(itemPricesRoute(row.item.name, row.item.quantity, row.item.unit)) },
+                onSignIn = { signIn() },
             )
         }
     }
 }
+
+/** Route de la comparaison d'un produit ; la quantité et l'unité servent à estimer le coût. */
+private fun itemPricesRoute(name: String, quantity: Double, unit: MeasureUnit): String =
+    "price/${Uri.encode(name)}?qty=${quantity}&unit=${unit.name}"

@@ -17,6 +17,7 @@ Application Android native (Kotlin, Jetpack Compose, Material 3) de gestion de l
 - Recherche tolérante : casse, accents, pluriels, tirets/espaces, fautes de frappe (Damerau-Levenshtein). Aucune fusion automatique sur une correspondance incertaine.
 - Produits perso erronés : un appui long sur une suggestion de produit personnel propose de le supprimer du dictionnaire (confirmation ; refusé tant qu'une liste l'utilise, jamais possible pour un produit du dictionnaire de base). La suppression est aussi envoyée à l'API (`DELETE /v1/products/{id}`).
 - Fusion des doublons avec conversion d'unités (500 g + 1 kg = 1,5 kg) et choix en cas d'unités incompatibles.
+- Comparateur de prix (API **Komparo**) : « Comparer les prix » depuis la fiche d'un produit, « Comparer les prix de la liste » depuis le menu ⋮ d'une liste, et « Mes magasins » (icône magasin de l'écran des listes). Voir [Comparateur de prix](#comparateur-de-prix-komparo).
 - Thème clair / sombre / dynamique.
 
 ## Architecture
@@ -32,6 +33,20 @@ app/src/main/java/com/kaddie/app/
 - `AuthRepository` / `MockAuthRepository` : utilisateur local fictif ; future `CognitoAuthRepository`.
 - `ShoppingRemoteDataSource` : point d'extension pour l'API AWS ; le mock renvoie « indisponible » (pas de fausse synchronisation).
 - Injection de dépendances manuelle (`AppContainer`).
+
+## Comparateur de prix (Komparo)
+
+Compare le prix d'un produit de la liste dans les magasins E.Leclerc, Carrefour et Super U que vous avez choisis. Les prix viennent de l'API **Komparo** (`komparo-api`) : prospectus E.Leclerc du magasin et relevés collaboratifs Open Prices. **La couverture est partielle** : seuls certains produits ont un prix (promotions et mises en avant des prospectus, relevés de contributeurs), et l'application l'indique au lieu de présenter un prix manquant comme un prix absent.
+
+- **Mes magasins** (icône magasin de l'écran des listes) : on peut aussi **taper une ville ou un code postal** (géocodeur d'Android, sans clé d'API ni permission, limité à la France) ; si plusieurs communes portent ce nom, on choisit dans une liste, sinon la recherche part directement. Le rayon se règle avant. « Chercher autour de moi » lit la position approximative de l'appareil (permission `ACCESS_COARSE_LOCATION`, demandée à ce moment seulement, jamais de suivi), l'envoie arrondie à ~100 m à l'API et affiche les magasins du rayon choisi (2, 5, 10 ou 20 km). Le choix (10 magasins au plus) est conservé sur le téléphone (`SelectedStoresRepository`).
+- **Comparer les prix d'un produit** (fiche du produit, ou appui sur une ligne de « Prix de ma liste ») : offres identiques ou équivalentes d'abord, produits « similaires » sur demande. Chaque offre indique le prix payé (remises immédiates seulement), le prix au kg / L / unité, la quantité, les promotions **non incluses** (carte du magasin, lots) avec leur raison, la source avec sa date ou sa période de validité, un lien « Voir la source », et les alertes (relevé ancien, prix douteux). L'estimation « ≈ x € pour votre quantité » n'apparaît que si l'unité de la liste est compatible (kg/g, L/mL, pièces). Le bouton ↻ relit les sources en contournant le cache de l'API.
+- **Prix de ma liste** (menu ⋮ d'une liste) : un appel par produit restant à acheter (30 au plus, 3 en parallèle), avec le meilleur prix équivalent de chaque magasin. Il n'y a volontairement **pas de total** : avec des prix manquants, un total serait trompeur ; la couverture de chaque magasin est affichée à la place.
+- **Authentification** : aucune seconde connexion. L'API Komparo accepte le jeton Cognito de Kaddie (le pool et le client de Kaddie sont déclarés côté API). `BearerInterceptor` et `TokenRefreshAuthenticator` sont réutilisés ; une réponse 401/403 invite à se connecter.
+- **URL de l'API** : `KOMPARO_API_BASE_URL` dans `BuildConfig` (preprod : `https://komparo-api-preprod.cyrilmarchive.com/v1/`, prod : `https://komparo-api.cyrilmarchive.com/v1/`).
+- **Hors connexion** : les listes ne dépendent jamais de Komparo ; sans réseau, seule la comparaison indique « Connexion requise ».
+- **Tickets de caisse** (« Mes tickets de caisse » dans l'écran Mes magasins) : photographier (appareil photo, sans permission : `TakePicture` + `FileProvider`) ou importer une photo / un PDF. La photo est réduite (2 400 px, JPEG ≤ 3,5 Mo, orientation EXIF corrigée) puis envoyée à `POST /v1/receipts/analyze`, qui la fait lire par Amazon Bedrock (Nova 2 Lite, Europe) sans la conserver. L'écran de vérification permet de corriger, décocher ou ajouter des lignes, de choisir le magasin (proposé d'après l'enseigne du ticket) et signale tout écart entre la somme des lignes et le total. Seules les lignes validées sont enregistrées (`POST /v1/receipts`), privées, et apparaissent dans les comparaisons comme « Ticket de caisse · payé le JJ/MM/AAAA » pour ce magasin. Limite : 15 lectures par jour. Code : `domain/receipt`, `data/receipt` (préparation du document), `data/price/RetrofitReceiptRemoteDataSource`, `ui/receipts`.
+- **Code** : `domain/price` (modèles, estimation, sélection des meilleures offres, `CompareListUseCase`), `data/price` (API Retrofit, magasins choisis), `data/location` (position et recherche de commune), `ui/prices` (écrans et ViewModels). Les tests `PriceContractTests` lisent de vraies réponses de l'API (`app/src/test/resources/komparo/`), générées par le code de `komparo-api` avec les sources réelles ; les régénérer si le contrat évolue.
+- Règles R8 : `data.price.**` figure dans `proguard-rules.pro` (sérialisation) ; à conserver.
 
 ## Build
 

@@ -1,0 +1,543 @@
+{
+  "searchId": "75929cf0-3662-4116-92b6-a2ee8789e340",
+  "generatedAt": "2026-12-01T14:35:28.800Z",
+  "query": {
+    "raw": "beurre doux",
+    "normalized": "beurre doux",
+    "ean": null,
+    "tokens": [
+      "beurre",
+      "dou"
+    ],
+    "category": {
+      "id": "beurre",
+      "label": "Beurre"
+    },
+    "attributes": {
+      "butterSalt": "unsalted"
+    },
+    "interpretedBy": "RULES"
+  },
+  "sortBy": "NORMALIZED_PRICE",
+  "stores": [
+    {
+      "storeId": "leclerc-n13637594948",
+      "chain": "leclerc",
+      "chainLabel": "E.Leclerc",
+      "name": "E.Leclerc",
+      "format": "HYPER",
+      "address": {
+        "street": "Route d'Accès Leclerc Drive",
+        "postcode": "33560",
+        "city": "Sainte-Eulalie",
+        "display": "E.Leclerc, Route d'Accès Leclerc Drive, Sainte-Eulalie, Bordeaux, Gironde, Nouvelle-Aquitaine, France métropolitaine, 33560, France"
+      },
+      "latitude": 44.9054699,
+      "longitude": -0.4904872,
+      "website": "https://www.e.leclerc/mag/e-leclerc-sainte-eulalie",
+      "openingHours": "Mo-Fr 08:30-21:00; Sa 08:30-20:30; Su 09:00-12:30",
+      "osm": {
+        "type": "node",
+        "id": 13637594948,
+        "url": "https://www.openstreetmap.org/node/13637594948"
+      },
+      "catalogs": [
+        {
+          "collector": "open-prices",
+          "status": "AVAILABLE",
+          "mapping": "EXACT",
+          "merchantId": "NODE/13637594948",
+          "url": null,
+          "reason": null
+        },
+        {
+          "collector": "leclerc-prospectus",
+          "status": "AVAILABLE",
+          "mapping": "INFERRED",
+          "merchantId": "e-leclerc-sainte-eulalie",
+          "url": "https://www.e.leclerc/mag/e-leclerc-sainte-eulalie",
+          "reason": "Catalogue déduit de la page magasin e.leclerc (tag OSM website) ; promotions et mises en avant uniquement"
+        },
+        {
+          "collector": "leclerc-drive",
+          "status": "UNAVAILABLE",
+          "mapping": "UNRESOLVED",
+          "merchantId": null,
+          "url": "https://www.e.leclerc/mag/e-leclerc-sainte-eulalie",
+          "reason": "Catalogue non identifié : leclercdrive.fr répond 403 (protection DataDome) aux requêtes HTTP et à un navigateur headless standard ; e.leclerc n'expose que le catalogue national non alimentaire"
+        }
+      ],
+      "priceLookupAvailable": true,
+      "source": "OpenStreetMap (Nominatim)",
+      "updatedAt": "2026-12-01T14:35:28.783Z"
+    }
+  ],
+  "sources": [
+    {
+      "storeId": "leclerc-n13637594948",
+      "collector": "open-prices",
+      "status": "EMPTY",
+      "fromCache": false,
+      "collectedAt": "2026-12-01T14:35:28.800Z",
+      "durationMs": 817,
+      "resultCount": 0,
+      "message": null
+    },
+    {
+      "storeId": "leclerc-n13637594948",
+      "collector": "leclerc-prospectus",
+      "status": "OK",
+      "fromCache": false,
+      "collectedAt": "2026-12-01T14:35:28.800Z",
+      "durationMs": 1160,
+      "resultCount": 5,
+      "message": null
+    },
+    {
+      "storeId": "leclerc-n13637594948",
+      "collector": "leclerc-drive",
+      "status": "UNAVAILABLE",
+      "fromCache": false,
+      "collectedAt": null,
+      "durationMs": 0,
+      "resultCount": 0,
+      "message": "Catalogue non identifié : leclercdrive.fr répond 403 (protection DataDome) aux requêtes HTTP et à un navigateur headless standard ; e.leclerc n'expose que le catalogue national non alimentaire"
+    }
+  ],
+  "results": [
+    {
+      "rank": 1,
+      "resultId": "leclerc-n13637594948:leclerc-prospectus:3155253022143",
+      "storeId": "leclerc-n13637594948",
+      "collector": "leclerc-prospectus",
+      "productId": "3155253022143",
+      "ean": "3155253022143",
+      "name": "Beurre moulé doux 82% Mat. Gr.",
+      "brand": "PRÉSIDENT",
+      "description": "225 g.Le kg : 12,84 €.Par 2 (450 g) : 4,05 € au lieu de 5,78 €.Le kg : 9 €. Egalement disponible au même prix : Demi-Sel 80% Mat. Gr.",
+      "category": "Trafic",
+      "attributes": {
+        "reducedFat": false,
+        "fatPercentage": 82,
+        "butterSalt": "unsalted"
+      },
+      "quantity": 225,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "225 g.Le kg : 12,84 €.Par 2 (450 g) : 4,05 € au lieu de 5,78 €.Le kg : 9 €.",
+      "price": {
+        "regular": 2.89,
+        "effective": 2.89,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 12.84,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 12.84,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [
+        {
+          "type": "CONDITIONAL",
+          "label": "Par 2 : 4,05 € au lieu de 5,78 €",
+          "promoPrice": 2.025,
+          "condition": {
+            "minQuantity": 2,
+            "description": "Par 2 : 4,05 € au lieu de 5,78 €"
+          },
+          "validFrom": "2026-11-24",
+          "validTo": "2026-12-05",
+          "applied": false,
+          "notAppliedReason": "CONDITIONAL"
+        }
+      ],
+      "match": {
+        "level": "EQUIVALENT",
+        "score": 1,
+        "checked": [
+          "butterSalt",
+          "reducedFat"
+        ],
+        "mismatched": [],
+        "unknown": []
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/0533",
+      "imageUrl": "https://nos-catalogues-promos-v2.e.leclerc/media/c29c7df67d0a02e242eb1c163955fd63",
+      "source": {
+        "name": "Prospectus E.Leclerc SAINTE EULALIE — Aux petits soins !",
+        "kind": "MERCHANT_SITE",
+        "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/0533",
+        "observedAt": "2026-12-01",
+        "proofType": "CATALOGUE",
+        "reference": "leclerc-prospectus:26G125G:0533:dfb37bb5d4a0a68e85cd0ad2a3172834",
+        "validFrom": "2026-11-24",
+        "validTo": "2026-12-05",
+        "collectedAt": "2026-12-01T14:35:29.647Z",
+        "ageDays": 0,
+        "stale": false
+      },
+      "quality": {
+        "flags": []
+      }
+    },
+    {
+      "rank": 2,
+      "resultId": "leclerc-n13637594948:leclerc-prospectus:3252920015306",
+      "storeId": "leclerc-n13637594948",
+      "collector": "leclerc-prospectus",
+      "productId": "3252920015306",
+      "ean": "3252920015306",
+      "name": "BEURRE BARATTE GRAND CRU DOUX 82% MAT.GR.",
+      "brand": "LE GALL",
+      "description": "Au lait thermisé de vache. 250 g. Le kg : 13,60 €. Par 2 (500 g) : 5,10 € au lieu de 6,80 €. Le kg : 10,20 €. Également disponible au même prix : Beurre Baratte Grand Cru demi-sel 250 g (80% de Mat.Gr.)",
+      "category": null,
+      "attributes": {
+        "reducedFat": false,
+        "fatPercentage": 82,
+        "butterSalt": "unsalted"
+      },
+      "quantity": 250,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "Au lait thermisé de vache.",
+      "price": {
+        "regular": 3.4,
+        "effective": 3.4,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 13.6,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 13.6,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [
+        {
+          "type": "CONDITIONAL",
+          "label": "Par 2 : 5,10 € au lieu de 6,80 €",
+          "promoPrice": 2.55,
+          "condition": {
+            "minQuantity": 2,
+            "description": "Par 2 : 5,10 € au lieu de 6,80 €"
+          },
+          "validFrom": "2026-12-01",
+          "validTo": "2026-12-12",
+          "applied": false,
+          "notAppliedReason": "CONDITIONAL"
+        }
+      ],
+      "match": {
+        "level": "EQUIVALENT",
+        "score": 1,
+        "checked": [
+          "butterSalt",
+          "reducedFat"
+        ],
+        "mismatched": [],
+        "unknown": []
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G126G/0533",
+      "imageUrl": "https://nos-catalogues-promos-v2.e.leclerc/media/9f078a8c62ae7fcd063070b38dc60e7f",
+      "source": {
+        "name": "Prospectus E.Leclerc SAINTE EULALIE — Préparatifs des fêtes",
+        "kind": "MERCHANT_SITE",
+        "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G126G/0533",
+        "observedAt": "2026-12-01",
+        "proofType": "CATALOGUE",
+        "reference": "leclerc-prospectus:26G126G:0533:4006282e0f1b2f07b6ed70c8ae619d06",
+        "validFrom": "2026-12-01",
+        "validTo": "2026-12-12",
+        "collectedAt": "2026-12-01T14:35:29.678Z",
+        "ageDays": 0,
+        "stale": false
+      },
+      "quality": {
+        "flags": []
+      }
+    },
+    {
+      "rank": 3,
+      "resultId": "leclerc-n13637594948:leclerc-prospectus:3254550021658",
+      "storeId": "leclerc-n13637594948",
+      "collector": "leclerc-prospectus",
+      "productId": "3254550021658",
+      "ean": "3254550021658",
+      "name": "Beurre bio doux 82 % Mat. Gr.",
+      "brand": "ISIGNY SAINTE-MÈRE",
+      "description": "200 g.Le kg : 13,85 €.Par 2 (400 g) : 4,15 € au lieu de 5,54 €.Le kg : 10,38 €. Egalement disponible au même prix : Demi-sel 82 % Mat. Gr.",
+      "category": "Bio",
+      "attributes": {
+        "reducedFat": false,
+        "fatPercentage": 82,
+        "organic": true,
+        "butterSalt": "unsalted"
+      },
+      "quantity": 200,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "200 g.Le kg : 13,85 €.Par 2 (400 g) : 4,15 € au lieu de 5,54 €.Le kg : 10,38 €.",
+      "price": {
+        "regular": 2.77,
+        "effective": 2.77,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 13.85,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 13.85,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [
+        {
+          "type": "CONDITIONAL",
+          "label": "Par 2 : 4,15 € au lieu de 5,54 €",
+          "promoPrice": 2.075,
+          "condition": {
+            "minQuantity": 2,
+            "description": "Par 2 : 4,15 € au lieu de 5,54 €"
+          },
+          "validFrom": "2026-11-24",
+          "validTo": "2026-12-05",
+          "applied": false,
+          "notAppliedReason": "CONDITIONAL"
+        }
+      ],
+      "match": {
+        "level": "EQUIVALENT",
+        "score": 1,
+        "checked": [
+          "butterSalt",
+          "reducedFat"
+        ],
+        "mismatched": [],
+        "unknown": []
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/0533",
+      "imageUrl": "https://nos-catalogues-promos-v2.e.leclerc/media/154319e224fc88b52f5026c682dbfdff",
+      "source": {
+        "name": "Prospectus E.Leclerc SAINTE EULALIE — Aux petits soins !",
+        "kind": "MERCHANT_SITE",
+        "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/0533",
+        "observedAt": "2026-12-01",
+        "proofType": "CATALOGUE",
+        "reference": "leclerc-prospectus:26G125G:0533:6a94e6c0599f10962f1bf002fcdc19f6",
+        "validFrom": "2026-11-24",
+        "validTo": "2026-12-05",
+        "collectedAt": "2026-12-01T14:35:29.647Z",
+        "ageDays": 0,
+        "stale": false
+      },
+      "quality": {
+        "flags": []
+      }
+    },
+    {
+      "rank": 4,
+      "resultId": "leclerc-n13637594948:leclerc-prospectus:3248839628003",
+      "storeId": "leclerc-n13637594948",
+      "collector": "leclerc-prospectus",
+      "productId": "3248839628003",
+      "ean": "3248839628003",
+      "name": "Colin d'Alaska beurre citron surgelé",
+      "brand": "MARIE",
+      "description": "400 g.Le kg : 6,48 €. Même promotion disponible sur d'autres variétés signalées en magasin.",
+      "category": "Trafic",
+      "attributes": {
+        "reducedFat": false,
+        "storageType": "frozen"
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g.Le kg : 6,48 €.",
+      "price": {
+        "regular": 3.93,
+        "effective": 2.59,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 6.48,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 9.82,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [
+        {
+          "type": "NEW_PRICE",
+          "label": "Remise immédiate -34 %",
+          "promoPrice": 2.59,
+          "validFrom": "2026-11-24",
+          "validTo": "2026-12-05",
+          "applied": true,
+          "notAppliedReason": null
+        }
+      ],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.65,
+        "checked": [
+          "reducedFat"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "butterSalt"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : butterSalt"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/0533",
+      "imageUrl": "https://nos-catalogues-promos-v2.e.leclerc/media/31f7ab93f761e73367e6aaf2a3cf5097",
+      "source": {
+        "name": "Prospectus E.Leclerc SAINTE EULALIE — Aux petits soins !",
+        "kind": "MERCHANT_SITE",
+        "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/0533",
+        "observedAt": "2026-12-01",
+        "proofType": "CATALOGUE",
+        "reference": "leclerc-prospectus:26G125G:0533:38a885d414def25f63780002a64641cd",
+        "validFrom": "2026-11-24",
+        "validTo": "2026-12-05",
+        "collectedAt": "2026-12-01T14:35:29.647Z",
+        "ageDays": 0,
+        "stale": false
+      },
+      "quality": {
+        "flags": []
+      }
+    },
+    {
+      "rank": 5,
+      "resultId": "leclerc-n13637594948:leclerc-prospectus:3279840005194",
+      "storeId": "leclerc-n13637594948",
+      "collector": "leclerc-prospectus",
+      "productId": "3279840005194",
+      "ean": "3279840005194",
+      "name": "Gâche tranchée épaisse pur beurre Bio",
+      "brand": null,
+      "description": "400 g. Le kg : 9,88 €.",
+      "category": "Bio",
+      "attributes": {
+        "reducedFat": false,
+        "organic": true
+      },
+      "quantity": 400,
+      "unit": "g",
+      "packCount": null,
+      "packaging": "400 g. Le kg : 9,88 €.",
+      "price": {
+        "regular": 3.95,
+        "effective": 3.95,
+        "currency": "EUR",
+        "pricedBy": "PACKAGE",
+        "normalized": {
+          "value": 9.88,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        },
+        "regularNormalized": {
+          "value": 9.88,
+          "measure": "PER_KG",
+          "label": "EUR/kg"
+        }
+      },
+      "promotions": [],
+      "match": {
+        "level": "SIMILAR",
+        "score": 0.65,
+        "checked": [
+          "reducedFat"
+        ],
+        "mismatched": [],
+        "unknown": [
+          "butterSalt"
+        ],
+        "reason": "Critère(s) non vérifiable(s) : butterSalt"
+      },
+      "availability": "UNKNOWN",
+      "productUrl": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/0533",
+      "imageUrl": "https://nos-catalogues-promos-v2.e.leclerc/media/bf9c278737f3ae3f3b08f05eb47ab268",
+      "source": {
+        "name": "Prospectus E.Leclerc SAINTE EULALIE — Aux petits soins !",
+        "kind": "MERCHANT_SITE",
+        "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/0533",
+        "observedAt": "2026-12-01",
+        "proofType": "CATALOGUE",
+        "reference": "leclerc-prospectus:26G125G:0533:6d05425cc7d6898eb878aad4f0247c9a",
+        "validFrom": "2026-11-24",
+        "validTo": "2026-12-05",
+        "collectedAt": "2026-12-01T14:35:29.647Z",
+        "ageDays": 0,
+        "stale": false
+      },
+      "quality": {
+        "flags": []
+      }
+    }
+  ],
+  "cheapest": {
+    "resultId": "leclerc-n13637594948:leclerc-prospectus:3155253022143",
+    "storeId": "leclerc-n13637594948",
+    "value": 12.84,
+    "measure": "PER_KG",
+    "criteria": {
+      "measure": "PER_KG",
+      "matchLevels": [
+        "IDENTICAL",
+        "EQUIVALENT"
+      ],
+      "promotions": "IMMEDIATE_ONLY",
+      "candidates": 3,
+      "tieBreakers": [
+        "packagePrice",
+        "matchScore",
+        "resultId"
+      ]
+    },
+    "explanation": "Prix EUR/kg le plus bas (12.84) parmi 3 produit(s) IDENTICAL/EQUIVALENT vendus au poids, réductions immédiates uniquement ; prix constaté le 2026-12-01 (Prospectus E.Leclerc SAINTE EULALIE — Aux petits soins !)."
+  },
+  "identicalGroups": [],
+  "summary": {
+    "resultCount": 5,
+    "equivalentCount": 3,
+    "similarCount": 2,
+    "notComparableExcluded": 0
+  },
+  "partial": true,
+  "errors": [
+    {
+      "storeId": "leclerc-n13637594948",
+      "collector": "leclerc-drive",
+      "code": "UNAVAILABLE",
+      "message": "Catalogue non identifié : leclercdrive.fr répond 403 (protection DataDome) aux requêtes HTTP et à un navigateur headless standard ; e.leclerc n'expose que le catalogue national non alimentaire"
+    }
+  ],
+  "limitations": [
+    "Les prix Open Prices sont des relevés participatifs datés (ticket ou étiquette) : vérifier `source.observedAt` et `source.stale`.",
+    "Les prospectus E.Leclerc (leclerc-prospectus) ne contiennent que les produits des catalogues en cours (promotions et mises en avant), valables sur la période `source.validFrom`/`validTo` : ce n'est pas l'intégralité du rayon.",
+    "Les catalogues Drive E.Leclerc, Carrefour et Super U ne sont pas interrogés (accès automatisé bloqué par les sites) : leurs sources sont signalées UNAVAILABLE.",
+    "Les promotions conditionnelles, fidélité ou de validité inconnue ne sont jamais appliquées au prix effectif.",
+    "Un prix unitaire invraisemblable pour la catégorie (quantité source probablement erronée) est signalé (`quality.flags`) et exclu du calcul du moins cher."
+  ]
+}
