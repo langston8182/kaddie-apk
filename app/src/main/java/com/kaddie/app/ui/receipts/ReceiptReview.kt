@@ -32,6 +32,8 @@ data class ReviewState(
     val warnings: List<String>,
     val formError: String? = null,
     val saving: Boolean = false,
+    /** Document réellement envoyé (type, dimensions, poids). */
+    val documentInfo: String = "",
 )
 
 private val dayFormat = DateTimeFormatter.ofPattern("dd/MM/uuuu").withResolverStyle(ResolverStyle.STRICT)
@@ -50,13 +52,14 @@ fun isoToInputDate(iso: String?): String =
 
 fun parseInputDate(text: String): LocalDate? = runCatching { LocalDate.parse(text.trim(), dayFormat) }.getOrNull()
 
-fun reviewFrom(analysis: ReceiptAnalysis, storeId: String?): ReviewState = ReviewState(
+fun reviewFrom(analysis: ReceiptAnalysis, storeId: String?, documentInfo: String = ""): ReviewState = ReviewState(
     storeId = storeId,
     merchant = analysis.merchant,
     date = isoToInputDate(analysis.purchasedOn),
     ticketTotal = analysis.total?.let(::formatDecimal).orEmpty(),
     lines = analysis.lines.mapIndexed { i, line -> line.toEditable(i) },
     warnings = analysis.warnings,
+    documentInfo = documentInfo,
 )
 
 private fun ReceiptLine.toEditable(id: Int) = EditableLine(
@@ -70,6 +73,20 @@ private fun ReceiptLine.toEditable(id: Int) = EditableLine(
 /** Somme des lignes cochées (celles dont le montant est lisible) : à comparer au total du ticket. */
 fun sumOfIncluded(lines: List<EditableLine>): Double =
     lines.filter { it.included }.sumOf { parseDecimal(it.total) ?: 0.0 }
+
+/** Résumé affiché dans la liste : détail (quantité ou poids) et montant payé, null si le montant est illisible. */
+data class LineSummary(val detail: String?, val price: Double?)
+
+fun lineSummary(line: EditableLine): LineSummary {
+    val weight = parseDecimal(line.weight)
+    val quantity = line.quantity.trim().toIntOrNull()
+    val detail = when {
+        weight != null -> "${formatWeight(weight)} kg"
+        quantity != null && quantity > 1 -> "Quantité : $quantity"
+        else -> null
+    }
+    return LineSummary(detail, parseDecimal(line.total)?.takeIf { it > 0.0 })
+}
 
 sealed interface DraftResult {
     data class Valid(val draft: ReceiptDraft) : DraftResult

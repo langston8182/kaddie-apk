@@ -17,7 +17,9 @@ import java.io.ByteArrayOutputStream
 import java.io.InputStream
 
 /** Plus grand côté d'une photo envoyée : assez pour lire un ticket long sans dépasser la taille acceptée par l'API. */
-internal const val MAX_IMAGE_SIDE = 2400
+internal const val MAX_IMAGE_SIDE = 6000
+
+internal fun kb(bytes: Int): String = if (bytes >= 1_000_000) "%.1f Mo".format(java.util.Locale.FRANCE, bytes / 1_000_000.0) else "${(bytes + 500) / 1000} Ko"
 
 /** Plus grand facteur de sous-échantillonnage (puissance de 2) qui garde le plus grand côté au moins égal à [maxSide]. */
 internal fun sampleSizeFor(width: Int, height: Int, maxSide: Int): Int {
@@ -52,7 +54,7 @@ class AndroidReceiptDocumentSource(
                 val bytes = resolver.openInputStream(uri)?.use { it.readUpTo(MAX_RECEIPT_BYTES + 1) }
                     ?: return ReceiptDocumentResult.Rejected("Impossible de lire ce fichier")
                 if (bytes.size > MAX_RECEIPT_BYTES) ReceiptDocumentResult.Rejected("Ce PDF dépasse 3,5 Mo : importez plutôt une photo du ticket")
-                else ReceiptDocumentResult.Ready(ReceiptDocument("application/pdf", bytes))
+                else ReceiptDocumentResult.Ready(ReceiptDocument("application/pdf", bytes, "PDF, ${kb(bytes.size)}"))
             }
             mime.startsWith("image/") -> loadImage(uri)
             else -> ReceiptDocumentResult.Rejected("Format non pris en charge : choisissez une photo ou un PDF")
@@ -69,13 +71,18 @@ class AndroidReceiptDocumentSource(
         val decoded = resolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, options) }
             ?: return ReceiptDocumentResult.Rejected("Image illisible")
         val oriented = decoded.rotatedLike(exifOrientation(uri))
+        val original = "${bounds.outWidth}×${bounds.outHeight}"
         val (width, height) = fitWithin(oriented.width, oriented.height, MAX_IMAGE_SIDE)
         val scaled = if (width == oriented.width && height == oriented.height) oriented else Bitmap.createScaledBitmap(oriented, width, height, true)
 
         for (quality in intArrayOf(85, 75, 65, 55)) {
             val out = ByteArrayOutputStream()
             scaled.compress(Bitmap.CompressFormat.JPEG, quality, out)
-            if (out.size() <= MAX_RECEIPT_BYTES) return ReceiptDocumentResult.Ready(ReceiptDocument("image/jpeg", out.toByteArray()))
+            if (out.size() <= MAX_RECEIPT_BYTES) {
+                val sent = "${scaled.width}×${scaled.height}"
+                val info = if (sent == original) "Image $sent, ${kb(out.size())}" else "Image $original envoyée en $sent, ${kb(out.size())}"
+                return ReceiptDocumentResult.Ready(ReceiptDocument("image/jpeg", out.toByteArray(), info))
+            }
         }
         return ReceiptDocumentResult.Rejected("Image trop volumineuse : recadrez le ticket ou reprenez la photo")
     }

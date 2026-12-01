@@ -34,6 +34,7 @@ import com.kaddie.app.domain.matching.ProductMatchingService
 import com.kaddie.app.domain.price.CompareListUseCase
 import com.kaddie.app.domain.price.PlaceGeocoder
 import com.kaddie.app.domain.price.PriceRemoteDataSource
+import com.kaddie.app.domain.receipt.IncomingDocuments
 import com.kaddie.app.domain.receipt.ReceiptDocumentSource
 import com.kaddie.app.domain.receipt.ReceiptRemoteDataSource
 import com.kaddie.app.domain.repository.ShoppingListRepository
@@ -85,6 +86,8 @@ class AppContainer(context: Context) {
         auth = authRepository,
     )
     val receiptDocuments: ReceiptDocumentSource = AndroidReceiptDocumentSource(context)
+    /** Ticket reçu par le bouton « Partager » d'une autre application (ex. l'application E.Leclerc). */
+    val incomingDocuments = IncomingDocuments()
     val selectedStores = SelectedStoresRepository(SharedPrefsStringPreference(context, "selected_stores"))
     val locationProvider: DeviceLocationProvider = AndroidLocationProvider(context)
     val placeGeocoder: PlaceGeocoder = AndroidPlaceGeocoder(context)

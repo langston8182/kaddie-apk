@@ -22,6 +22,8 @@ import com.kaddie.app.domain.receipt.SavedReceipt
 import com.kaddie.app.domain.receipt.suggestStore
 import com.kaddie.app.ui.receipts.DraftResult
 import com.kaddie.app.ui.receipts.EditableLine
+import com.kaddie.app.ui.receipts.LineSummary
+import com.kaddie.app.ui.receipts.lineSummary
 import com.kaddie.app.ui.receipts.ReceiptScanViewModel
 import com.kaddie.app.ui.receipts.ReceiptsState
 import com.kaddie.app.ui.receipts.ReceiptsViewModel
@@ -330,6 +332,25 @@ class ReceiptScanViewModelTests : MainDispatcherTest() {
         assertEquals(ScanState.Idle, vm.state.value)
     }
 
+    @Test fun retryReadsTheSameDocumentAgainOnceSignedIn() {
+        val remote = ScriptedReceipts(RemoteResult.Failure(RemoteError.Unauthorized))
+        val documents = FixedDocuments(ready)
+        val vm = viewModel(remote, documents)
+        vm.onDocumentChosen("content://partage")
+        assertTrue((vm.state.value as ScanState.Failed).error.needsSignIn)
+
+        remote.analysis = RemoteResult.Success(ANALYSIS)
+        vm.retry()
+        assertEquals(listOf("content://partage", "content://partage"), documents.uris)
+        assertEquals(2, vm.review().lines.size)
+    }
+
+    @Test fun retryWithoutDocumentGoesBackToTheChoice() {
+        val vm = viewModel(ScriptedReceipts(RemoteResult.Success(ANALYSIS)))
+        vm.retry()
+        assertEquals(ScanState.Idle, vm.state.value)
+    }
+
     @Test fun savesOnlyWhatTheUserCheckedAndCorrected() {
         val remote = ScriptedReceipts(RemoteResult.Success(ANALYSIS))
         val vm = viewModel(remote, stores = arrayOf(LECLERC))
@@ -359,6 +380,28 @@ class ReceiptScanViewModelTests : MainDispatcherTest() {
         assertTrue(vm.review().formError!!.contains("Connexion"))
         assertEquals(false, vm.review().saving)
         assertEquals(1, remote.saved.size)
+    }
+
+    @Test fun removesALineAndKeepsTheOthers() {
+        val vm = viewModel(ScriptedReceipts(RemoteResult.Success(ANALYSIS)))
+        vm.onDocumentChosen("content://ticket")
+        vm.removeLine(0)
+        assertEquals(listOf(1), vm.review().lines.map { it.id })
+        val added = vm.addLine()
+        assertEquals(2, added)
+        assertEquals(listOf(1, 2), vm.review().lines.map { it.id })
+    }
+
+    @Test fun cannotAddALineBeforeTheReview() {
+        assertNull(viewModel(ScriptedReceipts(RemoteResult.Success(ANALYSIS))).addLine())
+    }
+
+    @Test fun summarisesALineForTheList() {
+        val base = EditableLine(0, "Pommes", "1", "", "2,04")
+        assertEquals(LineSummary(null, 2.04), lineSummary(base))
+        assertEquals(LineSummary("Quantité : 6", 6.9), lineSummary(base.copy(quantity = "6", total = "6,90")))
+        assertEquals(LineSummary("0,512 kg", 2.04), lineSummary(base.copy(weight = "0,512")))
+        assertEquals(LineSummary(null, null), lineSummary(base.copy(total = "")))
     }
 
     @Test fun addsAndEditsLines() {

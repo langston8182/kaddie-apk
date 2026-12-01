@@ -41,10 +41,12 @@ class ReceiptScanViewModel(
 
     private var job: Job? = null
     private var nextLineId = 0
+    private var lastUri: String? = null
 
     /** [uri] : photo prise ou fichier choisi ; null si l'utilisateur a annulé. */
     fun onDocumentChosen(uri: String?) {
         if (uri == null || _state.value is ScanState.Working) return
+        lastUri = uri
         job?.cancel()
         job = viewModelScope.launch {
             _state.value = ScanState.Working("Préparation du document…")
@@ -60,15 +62,22 @@ class ReceiptScanViewModel(
                 is RemoteResult.Success -> {
                     val analysis = result.value
                     nextLineId = analysis.lines.size
-                    ScanState.Review(reviewFrom(analysis, suggestStore(analysis.merchant, selected.stores.value)?.id))
+                    ScanState.Review(reviewFrom(analysis, suggestStore(analysis.merchant, selected.stores.value)?.id, document.info))
                 }
                 is RemoteResult.Failure -> ScanState.Failed(describeReceiptError(result.error))
             }
         }
     }
 
+    /** Relit le dernier document choisi (ex. après une connexion) ; sans document, revient au choix. */
+    fun retry() {
+        val uri = lastUri
+        if (uri == null) reset() else onDocumentChosen(uri)
+    }
+
     fun reset() {
         job?.cancel()
+        lastUri = null
         _state.value = ScanState.Idle
     }
 
@@ -88,10 +97,16 @@ class ReceiptScanViewModel(
     fun setLineTotal(id: Int, value: String) = editLine(id) { it.copy(total = value.take(8)) }
     fun setIncluded(id: Int, included: Boolean) = editLine(id) { it.copy(included = included) }
 
-    fun addLine() = edit { review ->
-        if (review.lines.size >= MAX_LINES) review
-        else review.copy(lines = review.lines + EditableLine(nextLineId++, label = "", quantity = "1", weight = "", total = ""))
+    /** Ajoute une ligne vide et renvoie son identifiant, ou null si la limite est atteinte. */
+    fun addLine(): Int? {
+        val review = (_state.value as? ScanState.Review)?.value ?: return null
+        if (review.saving || review.lines.size >= MAX_LINES) return null
+        val id = nextLineId++
+        edit { it.copy(lines = it.lines + EditableLine(id, label = "", quantity = "1", weight = "", total = "")) }
+        return id
     }
+
+    fun removeLine(id: Int) = edit { review -> review.copy(lines = review.lines.filterNot { it.id == id }) }
 
     fun save() {
         val current = _state.value as? ScanState.Review ?: return

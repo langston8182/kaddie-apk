@@ -4,6 +4,13 @@ import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.draw.alpha
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material.icons.filled.Edit
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
@@ -96,7 +103,7 @@ fun ReceiptScanScreen(viewModel: ReceiptScanViewModel, onBack: () -> Unit, onSav
         when (val s = state) {
             ScanState.Idle -> Column(Modifier.padding(padding).padding(20.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
                 Text(
-                    "Photographiez ou importez un ticket de caisse : les lignes sont lues automatiquement, vous les vérifiez, " +
+                    "Photographiez ou importez un ticket de caisse (ou partagez-le vers Kaddie depuis l'application de l'enseigne) : les lignes sont lues automatiquement, vous les vérifiez, " +
                         "puis les prix payés alimentent vos comparaisons pour ce magasin.",
                     style = MaterialTheme.typography.bodyLarge,
                 )
@@ -121,8 +128,9 @@ fun ReceiptScanScreen(viewModel: ReceiptScanViewModel, onBack: () -> Unit, onSav
             }
             is ScanState.Failed -> Column(Modifier.padding(padding).padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Text(s.error.message, style = MaterialTheme.typography.bodyLarge)
-                if (s.error.needsSignIn) Button(onClick = onSignIn) { Text("Se connecter") }
-                OutlinedButton(onClick = viewModel::reset) { Text("Réessayer") }
+                if (s.error.needsSignIn) OutlinedButton(onClick = onSignIn) { Text("Se connecter") }
+                Button(onClick = viewModel::retry) { Text("Réessayer") }
+                OutlinedButton(onClick = viewModel::reset) { Text("Choisir un autre document") }
             }
             is ScanState.Review -> ReviewContent(s.value, stores, viewModel, onCancel = onBack, modifier = Modifier.padding(padding))
             ScanState.Saved -> Unit
@@ -135,12 +143,22 @@ private fun ReviewContent(review: ReviewState, stores: List<PriceStore>, vm: Rec
     val sum = sumOfIncluded(review.lines)
     val ticketTotal = parseDecimal(review.ticketTotal)
     val mismatch = ticketTotal != null && kotlin.math.abs(sum - ticketTotal) > SUM_TOLERANCE
+    var editing by rememberSaveable { mutableStateOf<Int?>(null) }
+    review.lines.firstOrNull { it.id == editing }?.let { line ->
+        LineEditorDialog(line, vm, onClose = { editing = null })
+    }
 
     LazyColumn(modifier, contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         item {
             Text(
                 "Vérifiez chaque ligne avant d'enregistrer : la lecture automatique peut se tromper.",
                 style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            val lineCount = review.lines.size
+            Text(
+                listOf("$lineCount ${if (lineCount > 1) "lignes lues" else "ligne lue"}", review.documentInfo).filter { it.isNotBlank() }.joinToString(" · "),
+                style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
@@ -188,49 +206,33 @@ private fun ReviewContent(review: ReviewState, stores: List<PriceStore>, vm: Rec
         }
         item { HorizontalDivider() }
         items(review.lines, key = { it.id }) { line ->
-            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Checkbox(checked = line.included, onCheckedChange = { vm.setIncluded(line.id, it) })
-                    OutlinedTextField(
-                        value = line.label,
-                        onValueChange = { vm.setLabel(line.id, it) },
-                        label = { Text("Produit") },
-                        enabled = line.included,
-                        modifier = Modifier.weight(1f),
-                    )
+            val summary = lineSummary(line)
+            val dim = if (line.included) 1f else 0.45f
+            Row(
+                Modifier.fillMaxWidth().heightIn(min = 64.dp).clickable { editing = line.id },
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Checkbox(checked = line.included, onCheckedChange = { vm.setIncluded(line.id, it) })
+                Column(Modifier.weight(1f).alpha(dim)) {
+                    Text(line.label.ifBlank { "Produit sans nom" }, style = MaterialTheme.typography.bodyLarge, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                    summary.detail?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
                 }
-                Row(Modifier.padding(start = 48.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedTextField(
-                        value = line.quantity,
-                        onValueChange = { vm.setQuantity(line.id, it) },
-                        label = { Text("Qté") },
-                        singleLine = true,
-                        enabled = line.included && line.weight.isBlank(),
-                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                        modifier = Modifier.width(72.dp),
-                    )
-                    OutlinedTextField(
-                        value = line.weight,
-                        onValueChange = { vm.setWeight(line.id, it) },
-                        label = { Text("Poids kg") },
-                        singleLine = true,
-                        enabled = line.included,
-                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                        modifier = Modifier.weight(1f),
-                    )
-                    OutlinedTextField(
-                        value = line.total,
-                        onValueChange = { vm.setLineTotal(line.id, it) },
-                        label = { Text("Payé €") },
-                        singleLine = true,
-                        enabled = line.included,
-                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                        modifier = Modifier.weight(1f),
-                    )
-                }
+                Text(
+                    summary.price?.let(::formatPrice) ?: "— €",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = if (summary.price == null && line.included) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.padding(horizontal = 8.dp).alpha(dim),
+                )
+                IconButton(onClick = { editing = line.id }) { Icon(Icons.Filled.Edit, contentDescription = "Modifier la ligne") }
+            }
+            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f))
+        }
+        item {
+            TextButton(onClick = { vm.addLine()?.let { editing = it } }) {
+                Icon(Icons.Filled.Add, contentDescription = null)
+                Text("  Ajouter une ligne")
             }
         }
-        item { TextButton(onClick = vm::addLine) { Text("Ajouter une ligne") } }
         item {
             Text(
                 buildString {
@@ -250,4 +252,59 @@ private fun ReviewContent(review: ReviewState, stores: List<PriceStore>, vm: Rec
             TextButton(onClick = onCancel, modifier = Modifier.fillMaxWidth()) { Text("Annuler") }
         }
     }
+}
+
+/** Édition d'une ligne dans une fenêtre dédiée : plus lisible qu'une rangée de champs serrés sur un petit écran. */
+@Composable
+private fun LineEditorDialog(line: EditableLine, vm: ReceiptScanViewModel, onClose: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onClose,
+        title = { Text("Modifier la ligne") },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                OutlinedTextField(
+                    value = line.label,
+                    onValueChange = { vm.setLabel(line.id, it) },
+                    label = { Text("Produit") },
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                OutlinedTextField(
+                    value = line.total,
+                    onValueChange = { vm.setLineTotal(line.id, it) },
+                    label = { Text("Montant payé (€)") },
+                    singleLine = true,
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    OutlinedTextField(
+                        value = line.quantity,
+                        onValueChange = { vm.setQuantity(line.id, it) },
+                        label = { Text("Quantité") },
+                        singleLine = true,
+                        enabled = line.weight.isBlank(),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                        modifier = Modifier.weight(1f),
+                    )
+                    OutlinedTextField(
+                        value = line.weight,
+                        onValueChange = { vm.setWeight(line.id, it) },
+                        label = { Text("Poids (kg)") },
+                        singleLine = true,
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+                        modifier = Modifier.weight(1f),
+                    )
+                }
+                Text(
+                    "Le poids ne sert qu'aux produits vendus au poids (fruits, viande…). Le montant est celui payé pour toute la ligne.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        },
+        confirmButton = { TextButton(onClick = onClose) { Text("OK") } },
+        dismissButton = {
+            TextButton(onClick = { vm.removeLine(line.id); onClose() }) { Text("Supprimer la ligne", color = MaterialTheme.colorScheme.error) }
+        },
+    )
 }

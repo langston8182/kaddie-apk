@@ -49,7 +49,8 @@ interface ReceiptRemoteDataSource {
 }
 
 /** Document prêt à l'envoi : image JPEG réduite ou PDF tel quel. */
-class ReceiptDocument(val mimeType: String, val bytes: ByteArray)
+/** [info] décrit ce qui part réellement vers l'API (type, dimensions, poids), affiché à la vérification pour comprendre une mauvaise lecture. */
+class ReceiptDocument(val mimeType: String, val bytes: ByteArray, val info: String = "")
 
 sealed interface ReceiptDocumentResult {
     data class Ready(val document: ReceiptDocument) : ReceiptDocumentResult

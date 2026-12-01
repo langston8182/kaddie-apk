@@ -1,6 +1,7 @@
 package com.kaddie.app
 
 import android.content.ActivityNotFoundException
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -13,7 +14,10 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.getValue
+import androidx.core.content.IntentCompat
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import androidx.compose.runtime.LaunchedEffect
+import com.kaddie.app.domain.receipt.isShareableReceiptType
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -51,12 +55,26 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val container = (application as KaddieApplication).container
+        // Après une rotation, l'intent d'origine est rejoué : le document n'a déjà plus à être traité.
+        if (savedInstanceState == null) offerSharedReceipt(intent)
         setContent {
             val settings by container.settings.settings.collectAsStateWithLifecycle()
             KaddieTheme(settings) {
                 KaddieNavHost(container)
             }
         }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        offerSharedReceipt(intent)
+    }
+
+    /** Ticket partagé depuis une autre application (PDF ou image) : transmis à l'écran d'ajout de ticket. */
+    private fun offerSharedReceipt(intent: Intent?) {
+        if (intent?.action != Intent.ACTION_SEND || !isShareableReceiptType(intent.type)) return
+        val uri = IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java) ?: intent.clipData?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.uri
+        if (uri != null) (application as KaddieApplication).container.incomingDocuments.offer(uri.toString())
     }
 }
 
@@ -97,6 +115,11 @@ private fun KaddieNavHost(container: AppContainer) {
             }
         }
         Unit
+    }
+    // Un ticket partagé depuis une autre application ouvre directement l'écran d'ajout.
+    val sharedReceipt by container.incomingDocuments.pending.collectAsStateWithLifecycle()
+    LaunchedEffect(sharedReceipt) {
+        if (sharedReceipt != null) navController.navigate("receipt-scan") { launchSingleTop = true }
     }
     // While signed out, the indicator doubles as a sign-in shortcut.
     val syncNow = { if (user == null) signIn() else container.syncManager.syncNow() }
@@ -180,6 +203,10 @@ private fun KaddieNavHost(container: AppContainer) {
                     initializer { ReceiptScanViewModel(container.receiptRemote, container.receiptDocuments, container.selectedStores) }
                 },
             )
+            val sharedDocument by container.incomingDocuments.pending.collectAsStateWithLifecycle()
+            LaunchedEffect(sharedDocument) {
+                container.incomingDocuments.take()?.let(vm::onDocumentChosen)
+            }
             ReceiptScanScreen(
                 viewModel = vm,
                 onBack = { navController.popBackStack() },
